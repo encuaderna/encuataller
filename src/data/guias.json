@@ -1,0 +1,1944 @@
+[
+ {
+  "id": "6a197a5b09b6ce37c81b38c5",
+  "name": "Set de reglas y separadores (impresión 3D)",
+  "description": "⚠️ No son imprescindibles, pero si estás comenzando te dan una precisión difícil de igualar a mano. Versión imprimible en 3D del set de separadores para encuadernación: piezas rígidas, perfectamente calibradas y duraderas.",
+  "category": "measuring",
+  "difficulty": "easy",
+  "estimated_cost": "$2-5",
+  "build_time": "2-4 horas (tiempo de impresión)",
+  "materials": [
+   {
+    "name": "Filamento PLA o PETG",
+    "quantity": "~50g",
+    "notes": "PLA es suficiente. PETG si quieres más resistencia a la humedad del taller"
+   },
+   {
+    "name": "Impresora 3D FDM",
+    "quantity": "1",
+    "notes": "Cualquier impresora con cama de al menos 15×15cm. Ender 3, Prusa Mini, Bambu A1 mini, etc."
+   },
+   {
+    "name": "Calibrador digital (pie de rey)",
+    "quantity": "1",
+    "notes": "Para verificar que las piezas impresas tienen el grosor correcto"
+   }
+  ],
+  "steps": [
+   {
+    "tip": "Busca sets que incluyan: 1mm, 1.5mm, 2mm, 2.5mm, 3mm, 4mm y 5mm. Así cubres toda la gama de papeles habituales.",
+    "title": "Descargar o diseñar los archivos",
+    "instruction": "Busca en Printables.com, Thingiverse o Makerworld con términos como 'bookbinding spacer', 'book spine gauge' o 'bookbinding separator set'. Si tienes Fusion 360 o FreeCAD, puedes diseñarlos tú mismo en 20 minutos.",
+    "order": 1
+   },
+   {
+    "tip": "La altura de capa de 0.1mm es clave: con 0.2mm las piezas delgadas (1-2mm) pueden tener variaciones de hasta 0.3mm.",
+    "title": "Configurar la impresión",
+    "instruction": "Altura de capa: 0.1mm (para mayor precisión dimensional). Relleno: 40% o más. Perímetros: 3 o más. Sin soporte necesario si las piezas son planas. Temperatura: según el filamento (PLA: 200-210°C / cama 60°C).",
+    "order": 2
+   },
+   {
+    "tip": "Si la pieza mide 2.3mm en lugar de 2mm, ajusta el 'escalado Z' o la calibración de pasos/mm de tu impresora.",
+    "title": "Imprimir por grosores",
+    "instruction": "Imprime primero las piezas de 2mm y 3mm para verificar que tu impresora está bien calibrada. Mide con el calibre antes de imprimir el set completo.",
+    "order": 3
+   },
+   {
+    "tip": "Imprime el número en relieve en el diseño 3D: es mucho más legible que escribir a mano en PLA.",
+    "title": "Verificar y etiquetar",
+    "instruction": "Mide cada pieza con el calibre antes de usarla. Si el grosor es correcto (±0.1mm), ya está lista. Puedes marcar el grosor con un rotulador permanente o diseñar las piezas con el número en relieve.",
+    "order": 4
+   },
+   {
+    "tip": "Las piezas en forma de L (escuadra) son especialmente útiles para verificar que las tapas quedan a la misma altura en ambos lados del libro.",
+    "title": "Piezas recomendadas del set",
+    "instruction": "Set básico: separadores planos de 1, 1.5, 2, 2.5, 3, 4 y 5mm (tamaño 6×6cm). Reglas largas de 20cm en 2 y 3mm. Opcional: cuña de calibración de lomo (forma de L) para medir el lomo en construcción.",
+    "order": 5
+   }
+  ],
+  "common_errors": [
+   {
+    "error": "Las piezas impresas no tienen el grosor declarado",
+    "solution": "Imprime a 0.1mm de altura de capa. Calibra el flujo de extrusión (flow rate) de tu impresora. Verifica midiendo un cubo de calibración antes."
+   },
+   {
+    "error": "Las piezas se doblan o deforman después de imprimir",
+    "solution": "Usa PETG en lugar de PLA si tu taller es cálido (>30°C). El PLA se ablanda por encima de 60°C pero en un taller normal es perfectamente estable."
+   },
+   {
+    "error": "No tengo impresora 3D",
+    "solution": "Muchas bibliotecas, fab labs y centros de makers ofrecen impresión 3D por encargo a bajo coste. También puedes pedir el set en servicios online como Craftcloud, JLC3DP o PCBWay 3D."
+   }
+  ],
+  "tips": "La ventaja de la versión 3D sobre el cartón piedra es la durabilidad y la precisión: el PLA no se comprime ni se deforma. Puedes personalizar los archivos añadiendo agujeros para colgarlos, ranuras para apilarlos o etiquetas en relieve. Si tienes una impresora en casa, el coste de material es mínimo."
+ },
+ {
+  "id": "6a197a5b09b6ce37c81b38c4",
+  "name": "Set de reglas y separadores (cartón piedra)",
+  "description": "⚠️ No son imprescindibles, pero si estás comenzando te ahorran mucho tiempo y errores. Un set de separadores de distintos grosores te permite espaciar páginas, calcular lomos y nivelar tapas con precisión y rapidez.",
+  "category": "measuring",
+  "difficulty": "easy",
+  "estimated_cost": "$3-6",
+  "build_time": "1-2 horas",
+  "materials": [
+   {
+    "name": "Cartón piedra 1mm",
+    "quantity": "2 hojas A4",
+    "notes": "Para separadores finos: páginas individuales, papeles de guarda"
+   },
+   {
+    "name": "Cartón piedra 2mm",
+    "quantity": "2 hojas A4",
+    "notes": "Para separadores medios: cuadernillos de 8-10 hojas 80g"
+   },
+   {
+    "name": "Cartón piedra 3mm",
+    "quantity": "1 hoja A4",
+    "notes": "Para separadores gruesos: cuadernillos de 16 hojas o papel offset"
+   },
+   {
+    "name": "Cartón piedra 4mm",
+    "quantity": "1 hoja A4",
+    "notes": "Para calcular lomos de libros completos (10-15 cuadernillos)"
+   },
+   {
+    "name": "Regla metálica y cúter",
+    "quantity": "1 de cada",
+    "notes": "Corte limpio y recto es fundamental"
+   },
+   {
+    "name": "Rotulador permanente",
+    "quantity": "1",
+    "notes": "Para etiquetar cada pieza"
+   }
+  ],
+  "steps": [
+   {
+    "tip": "Empieza por los grosores 2mm y 3mm, que son los más usados en encuadernación con papel 80g.",
+    "title": "Planificar el set",
+    "instruction": "Decide qué piezas necesitas. Un set básico incluye: 4 reglas largas (20cm) de 1, 2, 3 y 4mm, y 8 separadores cuadrados (5×5cm) de los mismos grosores (2 de cada).",
+    "order": 1
+   },
+   {
+    "tip": "Apoya el cartón sobre una superficie dura y plana. Una tabla de DM es ideal.",
+    "title": "Cortar las reglas largas",
+    "instruction": "De cada grosor de cartón, corta tiras de 20×2cm con cúter y regla metálica. Haz el corte en 2-3 pasadas sin presionar demasiado para evitar que el cartón se comprima.",
+    "order": 2
+   },
+   {
+    "tip": "Haz al menos 2 de cada grosor para poder usarlos en pares (uno a cada lado del libro).",
+    "title": "Cortar los separadores cuadrados",
+    "instruction": "Corta cuadrados de 5×5cm de cada grosor. Estos son los que más usarás: van entre las tapas y el texto para nivelar y calcular alturas.",
+    "order": 3
+   },
+   {
+    "tip": "Usa un color distinto por grosor si tienes rotuladores de colores: te ahorras leer las etiquetas cuando tienes las manos llenas.",
+    "title": "Etiquetar cada pieza",
+    "instruction": "Escribe el grosor con rotulador en el canto de cada pieza: '1mm', '2mm', '3mm', '4mm'. En las reglas, márcalo también en la cara superior.",
+    "order": 4
+   },
+   {
+    "tip": "Una caja de cartón plana tipo carpeta es perfecta para almacenar el set.",
+    "title": "Guardar el set",
+    "instruction": "Junta todas las piezas con una goma elástica o en una bolsa con cierre. Guárdalas planas para que no se comben.",
+    "order": 5
+   }
+  ],
+  "common_errors": [
+   {
+    "error": "El cartón se comprime al cortarlo y pierde su grosor real",
+    "solution": "No presiones el cúter con fuerza. Haz 2-3 pasadas suaves. Verifica el grosor real con un calibre o comparándolo con el grosor declarado del cartón."
+   },
+   {
+    "error": "Las piezas se doblan con el tiempo",
+    "solution": "Guárdalas siempre planas y protegidas. Si ya están combadas, prénzalas una noche entre libros pesados."
+   },
+   {
+    "error": "No sé qué grosor usar para mi papel",
+    "solution": "Regla práctica: papel 80g → 0.1mm por hoja. 10 hojas dobladas (cuadernillo de 20 páginas) = 1mm. Ajusta según el papel que uses."
+   }
+  ],
+  "tips": "Este set no es obligatorio: puedes medir con calibre o improvisar con cartones reciclados. Pero si vas a hacer varios libros, tener separadores calibrados te ahorra tiempo y da resultados más consistentes. El cartón piedra es ideal porque no se comprime bajo presión."
+ },
+ {
+  "id": "6a1979ab2f3959b8b555a13d",
+  "name": "Punzón de corcho y clavo",
+  "description": "Punzón casero hecho con un corcho de botella y un clavo grueso. Perfecto para perforar signaturas antes de coser. Cuesta casi nada y funciona muy bien.",
+  "category": "sewing",
+  "difficulty": "easy",
+  "estimated_cost": "$0-1",
+  "build_time": "10 min",
+  "materials": [
+   {
+    "name": "Corcho de botella de vino",
+    "quantity": "1",
+    "notes": "Que sea denso y firme, no desmenuzado"
+   },
+   {
+    "name": "Clavo de acero de 2-3mm de diámetro",
+    "quantity": "1",
+    "notes": "Largo: 5-6 cm. Cuanto más fino, más preciso el agujero"
+   },
+   {
+    "name": "Tenazas o alicates",
+    "quantity": "1",
+    "notes": "Para manipular el clavo caliente (opcional)"
+   }
+  ],
+  "steps": [
+   {
+    "tip": "Los corchos de vino espumoso (cava, champán) son más largos y densos, ideales para esto.",
+    "title": "Preparar el corcho",
+    "instruction": "Inspecciona el corcho: debe estar entero y ser firme. Si está muy seco o desmenuzado, busca otro. La zona central del corcho es donde irá el clavo.",
+    "order": 1
+   },
+   {
+    "tip": "El calor ayuda a penetrar el corcho sin partirlo. Si no tienes mechero, empuja el clavo con fuerza constante y movimiento giratorio.",
+    "title": "Introducir el clavo",
+    "instruction": "Calienta la punta del clavo con un mechero durante 10-15 segundos (opcional pero recomendado). Empuja el clavo recto por el centro del extremo plano del corcho, girando ligeramente mientras empujas.",
+    "order": 2
+   },
+   {
+    "tip": "Si el clavo se tambalea, sácalo, aplica una gota de pegamento (cola blanca o superglue) e insértalo de nuevo. Deja secar antes de usar.",
+    "title": "Ajustar la profundidad y probar",
+    "instruction": "Deja salir unos 2-3 cm de punta de clavo. Prueba el punzón perforando una pila de 5-6 hojas dobladas apoyadas sobre una superficie dura (madera o cutting mat).",
+    "order": 3
+   }
+  ],
+  "common_errors": [
+   {
+    "error": "El corcho se parte al insertar el clavo",
+    "solution": "Calienta más el clavo o humedece ligeramente el extremo del corcho con agua. También puedes hacer un agujero guía muy fino primero con otro clavo más delgado."
+   },
+   {
+    "error": "El clavo se dobla al perforar papel grueso",
+    "solution": "Usa un clavo más grueso (2.5-3mm) y apoya siempre el papel sobre una superficie dura. No perfores en el aire."
+   },
+   {
+    "error": "El punzón resbala en la mano",
+    "solution": "Envuelve el corcho con hilo encerado o una goma elástica para mejorar el agarre."
+   },
+   {
+    "error": "Los agujeros quedan irregulares o rasgados",
+    "solution": "La punta del clavo debe estar recta. Si está doblada, enderézala con alicates o cámbiala por un clavo nuevo."
+   }
+  ],
+  "tips": "Para un punzón más resistente, puedes usar un corcho de pizarra o un tapón de goma. Si vas a perforar muchos libros, considera hacer el punzón de encuadernación con mango de madera (también disponible en esta guía)."
+ },
+ {
+  "id": "6a1979ab2f3959b8b555a13c",
+  "name": "Plegadera de madera",
+  "description": "Herramienta esencial para plegar papel con precisión. Hecha con madera dura lijada, es más suave con el papel que el plástico y dura toda la vida.",
+  "category": "folding",
+  "difficulty": "easy",
+  "estimated_cost": "$1-3",
+  "build_time": "30-45 min",
+  "materials": [
+   {
+    "name": "Listón de madera dura (20×3×1 cm)",
+    "quantity": "1",
+    "notes": "Haya, roble o bambú. Evita maderas blandas como el pino."
+   },
+   {
+    "name": "Papel de lija (grano 120 y 220)",
+    "quantity": "1 hoja de cada",
+    "notes": ""
+   },
+   {
+    "name": "Aceite de linaza o cera de abeja",
+    "quantity": "Pequeña cantidad",
+    "notes": "Para sellar la madera"
+   }
+  ],
+  "steps": [
+   {
+    "tip": "No hagas la punta demasiado fina o afilada: necesitas una arista roma que deslice sin cortar el papel.",
+    "title": "Dar forma al extremo activo",
+    "instruction": "Con lija de grano 120, redondea uno de los extremos cortos del listón hasta obtener una punta ovalada y suave, sin aristas. El perfil debe ser similar a una espátula redondeada.",
+    "order": 1
+   },
+   {
+    "tip": "Pasa el dedo por toda la superficie: no debe haber ninguna aspereza que pueda marcar el papel.",
+    "title": "Afinar con lija fina",
+    "instruction": "Pasa la lija de grano 220 por toda la pieza, especialmente por el extremo activo y los cantos largos. La superficie debe quedar completamente lisa al tacto.",
+    "order": 2
+   },
+   {
+    "tip": "El sellado evita que la madera absorba humedad del papel y se deforme con el tiempo.",
+    "title": "Sellar la madera",
+    "instruction": "Aplica una capa fina de aceite de linaza o cera de abeja con un trapo. Deja penetrar 10 minutos y elimina el exceso. Deja secar 2-3 horas antes de usar.",
+    "order": 3
+   }
+  ],
+  "common_errors": [
+   {
+    "error": "La plegadera marca o raya el papel al usarla",
+    "solution": "El extremo activo no está suficientemente pulido o tiene una arista viva. Vuelve a lijar con grano 220 y 400 hasta que el perfil sea completamente suave y redondeado."
+   },
+   {
+    "error": "La madera se astilla al lijar",
+    "solution": "Lija siempre en la dirección de la veta, nunca en contra. Si la madera es muy porosa, aplica una capa de sellador antes del lijado fino."
+   },
+   {
+    "error": "La plegadera se curva con la humedad",
+    "solution": "Asegúrate de sellar bien con aceite o cera. Guárdala en posición plana, nunca apoyada en vertical."
+   }
+  ],
+  "tips": "Puedes hacer dos variantes: una con punta ovalada para plegados finos y otra con extremo más ancho para cuadernillos grandes. El bambú es ideal: es muy duro, ligero y resistente a la humedad."
+ },
+ {
+  "id": "6a1979ab2f3959b8b555a13b",
+  "name": "Prensa de corte (Lying Press)",
+  "description": "Prensa horizontal con mordazas de madera y tornillos laterales. Se usa para sujetar el libro de lado y trabajar el lomo: cepillar, redondear y aplicar colas.",
+  "category": "pressing",
+  "difficulty": "medium",
+  "estimated_cost": "$15-25",
+  "build_time": "3-4 horas",
+  "materials": [
+   {
+    "name": "Tablón de madera maciza (50×8×4 cm)",
+    "quantity": "2",
+    "notes": "Las dos mordazas principales, madera dura preferiblemente"
+   },
+   {
+    "name": "Varilla roscada M10 (15 cm)",
+    "quantity": "2",
+    "notes": "Una en cada extremo"
+   },
+   {
+    "name": "Tuercas de mariposa M10",
+    "quantity": "4",
+    "notes": "2 por varilla"
+   },
+   {
+    "name": "Arandelas grandes M10",
+    "quantity": "4",
+    "notes": ""
+   },
+   {
+    "name": "Taladro y broca de 10mm",
+    "quantity": "1",
+    "notes": ""
+   },
+   {
+    "name": "Sierra o ingletadora",
+    "quantity": "1",
+    "notes": "Para cortar los tablones a medida"
+   }
+  ],
+  "steps": [
+   {
+    "tip": "La planitud de las mordazas es lo más importante: cualquier irregularidad marcará el lomo del libro.",
+    "title": "Cortar y limpiar los tablones",
+    "instruction": "Corta los dos tablones a la misma longitud (50 cm aprox). Lija todas las caras. Las caras internas (las que se tocan) deben quedar completamente planas y paralelas entre sí.",
+    "order": 1
+   },
+   {
+    "tip": "Si no tienes prensa de banco, sujeta los tablones con pinzas antes de perforar.",
+    "title": "Perforar los agujeros de las varillas",
+    "instruction": "Marca dos puntos a 3 cm de cada extremo, centrados en el canto del tablón. Perfora con broca de 10mm atravesando ambos tablones a la vez para asegurar la alineación.",
+    "order": 2
+   },
+   {
+    "tip": "Comprueba que los tablones quedan perfectamente paralelos cuando aprietas las tuercas.",
+    "title": "Ensamblar la prensa",
+    "instruction": "Pasa las varillas por los agujeros y coloca arandelas y tuercas de mariposa en ambos extremos de cada varilla.",
+    "order": 3
+   },
+   {
+    "tip": "El libro no debe moverse al cepillar o aplicar cola, pero tampoco debe quedar aplastado.",
+    "title": "Probar con un libro",
+    "instruction": "Coloca el libro horizontalmente entre las mordazas con el lomo hacia arriba o hacia ti. Aprieta las tuercas de mariposa de forma alternada hasta que el libro quede bien sujeto sin deformarse.",
+    "order": 4
+   }
+  ],
+  "common_errors": [
+   {
+    "error": "El libro resbala al trabajar el lomo",
+    "solution": "Aprieta más las tuercas, o forra las caras internas de las mordazas con lija fina (grano 120) pegada con cola blanca para dar agarre."
+   },
+   {
+    "error": "Los tablones se doblan al apretar fuerte",
+    "solution": "Usa madera maciza dura (haya, roble, pino seco). Evita DM o contrachapado para esta pieza."
+   },
+   {
+    "error": "La prensa no cabe en la mesa al trabajar",
+    "solution": "Añade dos patas cortas en los extremos inferiores para que la prensa quede elevada y puedas sujetarla con pinzas de banco."
+   }
+  ],
+  "tips": "Puedes hacer las mordazas más largas (70-80 cm) para trabajar con libros grandes. Si forras las caras internas con cuero o fieltro, protegerás mejor las tapas del libro."
+ },
+ {
+  "id": "6a1979ab2f3959b8b555a13a",
+  "name": "Prensa de libros",
+  "description": "Prensa clásica de dos tableros con tornillos de mariposa. Imprescindible para prensar libros recién encolados mientras secan.",
+  "category": "pressing",
+  "difficulty": "easy",
+  "estimated_cost": "$8-15",
+  "build_time": "1-2 horas",
+  "materials": [
+   {
+    "name": "Tablero de madera (40×15×2 cm)",
+    "quantity": "2",
+    "notes": "Madera maciza o DM grueso"
+   },
+   {
+    "name": "Varilla roscada M8 (25 cm)",
+    "quantity": "2",
+    "notes": "Una en cada extremo"
+   },
+   {
+    "name": "Tuercas de mariposa M8",
+    "quantity": "4",
+    "notes": "2 por varilla"
+   },
+   {
+    "name": "Arandelas grandes M8",
+    "quantity": "4",
+    "notes": "Para no hundir la tuerca en la madera"
+   },
+   {
+    "name": "Taladro y broca de 8mm",
+    "quantity": "1",
+    "notes": "Para perforar los tableros"
+   }
+  ],
+  "steps": [
+   {
+    "tip": "Comprueba la planitud apoyando los tableros sobre una superficie plana y mirando desde el lado.",
+    "title": "Preparar los tableros",
+    "instruction": "Lija ambos tableros por todas las caras hasta que queden lisos. Las caras internas deben ser perfectamente planas para ejercer presión uniforme.",
+    "order": 1
+   },
+   {
+    "tip": "Perfora los dos tableros juntos para asegurar la alineación perfecta.",
+    "title": "Marcar y perforar los agujeros",
+    "instruction": "Marca dos puntos a 2 cm de cada extremo corto, centrados en el ancho. Perfora con broca de 8mm en ambos tableros asegurándote de que los agujeros coincidan exactamente.",
+    "order": 2
+   },
+   {
+    "tip": "Las varillas deben quedar verticales y paralelas entre sí.",
+    "title": "Insertar las varillas",
+    "instruction": "Pasa cada varilla por los agujeros de ambos tableros. Coloca una arandela y una tuerca de mariposa en cada extremo.",
+    "order": 3
+   },
+   {
+    "tip": "Nunca aprietes un solo lado hasta el fondo: siempre alterna para evitar que el libro se ladee.",
+    "title": "Probar la prensa",
+    "instruction": "Coloca un libro entre los tableros y aprieta las tuercas de mariposa de forma alternada y progresiva, un poco en cada lado, para aplicar presión uniforme.",
+    "order": 4
+   }
+  ],
+  "common_errors": [
+   {
+    "error": "Los tableros no ejercen presión uniforme y el libro queda combado",
+    "solution": "Verifica que los tableros sean perfectamente planos. Si tienen deformaciones, cámbiálos o intercala una lámina de cartón grueso para distribuir la presión."
+   },
+   {
+    "error": "Las varillas se tuercen al apretar",
+    "solution": "Usa varilla de al menos M8 (8mm de diámetro). Para prensas grandes, sube a M10."
+   },
+   {
+    "error": "Las tuercas de mariposa se aflojan solas",
+    "solution": "Añade una arandela de presión (grower) bajo cada tuerca de mariposa."
+   }
+  ],
+  "tips": "Puedes forrar las caras internas con fieltro o corcho fino para proteger las tapas delicadas. Útil también como prensa de secado para encuadernaciones con tela o papel decorado."
+ },
+ {
+  "id": "6a1977032b313b6a661fa6a6",
+  "name": "Costura Etíope (Ethiopian Stitch)",
+  "description": "4–10+ cuadernillos, 4–8 agujeros. Costura a dos agujas con enlaces únicos en las esquinas y nudos visibles. La tapa blanda permite apertura completamente plana. Nivel maestro.",
+  "category": "sewing",
+  "difficulty": "hard",
+  "estimated_cost": "$5-10",
+  "build_time": "3.5 horas",
+  "materials": [
+   {
+    "name": "Hilo encerado muy resistente (nº 40–50)",
+    "quantity": "~500 cm por cuadernillo",
+    "notes": "La Etíope usa más hilo que cualquier otra costura"
+   },
+   {
+    "name": "2 agujas largas de encuadernación",
+    "quantity": "2",
+    "notes": "Obligatorio: esta costura usa siempre dos agujas"
+   },
+   {
+    "name": "6–8 cuadernillos de 8–10 hojas",
+    "quantity": "6-8",
+    "notes": ""
+   },
+   {
+    "name": "Tapas blandas de piel o cartón flexible (1mm)",
+    "quantity": "2",
+    "notes": "La tapa debe ser flexible para la apertura plana"
+   },
+   {
+    "name": "Punzón y regla",
+    "quantity": "1 de cada",
+    "notes": ""
+   },
+   {
+    "name": "Prensa o tablero con pinzas",
+    "quantity": "1",
+    "notes": ""
+   }
+  ],
+  "steps": [
+   {
+    "tip": "El material de la tapa es crucial: demasiado rígido y el libro no abrirá plano; demasiado blando y no protegerá bien.",
+    "title": "Preparar las tapas blandas",
+    "instruction": "Las tapas de la costura Etíope se cosen con el texto, no se pegan después. Perfora las tapas con los mismos agujeros que los cuadernillos. Las tapas deben sobresalir 3mm por todos los lados excepto el lomo.",
+    "order": 1
+   },
+   {
+    "tip": "Atar las agujas a ambos extremos del hilo antes de empezar te dará más control.",
+    "title": "Enhebrar dos agujas en el mismo hilo",
+    "instruction": "Usa UN hilo largo (≈ 80 cm) con una aguja en cada extremo. La costura Etíope se trabaja siempre con dos agujas desde el centro del hilo.",
+    "order": 2
+   },
+   {
+    "tip": "Este anclaje doble es lo que da rigidez a los extremos del libro.",
+    "title": "Anclar las tapas al primer cuadernillo",
+    "instruction": "Pasa ambas agujas desde dentro del primer cuadernillo hacia fuera por los agujeros extremos. Luego pásalas a través de los agujeros de la tapa anterior. Ambas agujas deben quedar en el exterior.",
+    "order": 3
+   },
+   {
+    "tip": "El cruce debe ser siempre en el mismo sentido (aguja derecha sobre aguja izquierda, o viceversa). La consistencia crea el patrón.",
+    "title": "El enlace esquinado (gesto único)",
+    "instruction": "En cada agujero intermedio, las dos agujas se 'cruzan' en el lomo exterior: una pasa por encima de la otra formando un nudo que queda visible. Este nudo esquinado es la firma visual de la Etíope.",
+    "order": 4
+   },
+   {
+    "tip": "Observa el lomo frecuentemente: el patrón de nudos debe ser una línea perfectamente horizontal en cada posición.",
+    "title": "Añadir cuadernillos uno a uno",
+    "instruction": "Para cada nuevo cuadernillo, repite el proceso de doble aguja. En los agujeros donde los cuadernillos se enlazan, forma el nudo esquinado incorporando el hilo del cuadernillo anterior.",
+    "order": 5
+   },
+   {
+    "tip": "El remate doble es esencial: si uno falla, el segundo mantiene la tensión del libro.",
+    "title": "Anclar la tapa posterior y remate",
+    "instruction": "La tapa posterior se cose igual que la anterior: doble aguja, nudos esquinados, anclajeextremo. Remata con un nudo de cirujano doble en cada aguja y esconde los cabos bajo la tapa.",
+    "order": 6
+   }
+  ],
+  "common_errors": [
+   {
+    "error": "Las dos agujas se enredan constantemente",
+    "solution": "Trabaja en una superficie plana y mantén las dos agujas a lados opuestos del libro en todo momento. Nunca dejes las agujas colgando: pásalas por la tapa para anclarlas entre pasos."
+   },
+   {
+    "error": "Los nudos esquinados quedan en el interior",
+    "solution": "Los nudos deben formarse siempre en el exterior del lomo. Si los ves por dentro, estás cruzando las agujas en la dirección equivocada."
+   },
+   {
+    "error": "El libro no abre completamente plano",
+    "solution": "Asegúrate de que las tapas son suficientemente flexibles y de que la tensión del hilo es uniforme. Un libro Etíope bien cosido debería abrirse plano sin forzarlo."
+   }
+  ],
+  "tips": "La Costura Etíope tiene una historia de más de 1.000 años en manuscritos etíopes y eritreos. Investigar los libros históricos originales te dará inspiración sobre materiales auténticos (cuero de cabra, hilo de cáñamo) y variaciones del patrón que no aparecen en los tutoriales modernos."
+ },
+ {
+  "id": "6a1977032b313b6a661fa6a5",
+  "name": "Costura a la Greca (Greca Stitch)",
+  "description": "6–12+ cuadernillos, 6–10 agujeros + nervios. Encuadernación clásica con nervios visibles. Puede ser continua (española) o alterna (francesa). La más elegante de las costuras con lomo expuesto.",
+  "category": "sewing",
+  "difficulty": "hard",
+  "estimated_cost": "$5-10",
+  "build_time": "3 horas",
+  "materials": [
+   {
+    "name": "Hilo de lino encerado (nº 35–40)",
+    "quantity": "~400 cm por cuadernillo",
+    "notes": "El lino da la tensión necesaria para los nervios"
+   },
+   {
+    "name": "2 agujas largas",
+    "quantity": "2",
+    "notes": ""
+   },
+   {
+    "name": "8–10 cuadernillos de 10–12 hojas",
+    "quantity": "8-10",
+    "notes": ""
+   },
+   {
+    "name": "Tiras de pergamino o cartón (nervios)",
+    "quantity": "2-4 tiras",
+    "notes": "5mm de ancho, longitud = anchura del lomo"
+   },
+   {
+    "name": "Tapas de cartón grueso (3mm)",
+    "quantity": "2",
+    "notes": ""
+   },
+   {
+    "name": "Prensa de encuadernación",
+    "quantity": "1",
+    "notes": "Esencial para mantener la alineación con nervios"
+   }
+  ],
+  "steps": [
+   {
+    "tip": "En la encuadernación clásica los nervios se colocan a 1/4 y 3/4 de la altura del libro, más uno cerca de cabeza y otro de pie.",
+    "title": "Planificar la posición de los nervios",
+    "instruction": "Los nervios son las tiras horizontales que atraviesan el lomo. Decide cuántos nervios quieres (2–4) y su posición. Márcalos en todos los cuadernillos con la misma plantilla.",
+    "order": 1
+   },
+   {
+    "tip": "Los nervios de pergamino son más auténticos; los de cartón son más fáciles de trabajar para principiantes.",
+    "title": "Preparar los nervios",
+    "instruction": "Corta las tiras de pergamino o cartón al ancho exacto del bloque de cuadernillos. Deben quedar justos, sin sobresalir.",
+    "order": 2
+   },
+   {
+    "tip": "Esta es la principal diferencia con otras costuras: los agujeros no están equidistantes sino agrupados en parejas alrededor de cada nervio.",
+    "title": "Perforar agujeros alrededor de los nervios",
+    "instruction": "En cada posición de nervio, perfora 2 agujeros: uno justo antes y uno justo después del nervio. Los nervios quedan 'enmarcados' entre dos agujeros.",
+    "order": 3
+   },
+   {
+    "tip": "En el modo español el hilo es continuo y pasa por todos los cuadernillos uno tras otro. En el modo francés/alterno salta cuadernillos.",
+    "title": "Coser pasando por los nervios (modo español/continuo)",
+    "instruction": "Al llegar a cada pareja de agujeros, el hilo rodea el nervio por fuera antes de entrar al cuadernillo siguiente. El nervio queda literalmente 'cosido' al bloque.",
+    "order": 4
+   },
+   {
+    "tip": "Estas cadenetas de cabeza y pie son estructurales: mantienen el bloque compacto en los puntos más vulnerables.",
+    "title": "Formar cadenetas en cabeza y pie",
+    "instruction": "En los agujeros de los extremos (cabeza y pie), forma cadenetas enlazando cada cuadernillo con el anterior, igual que en la costura Cadeneta básica.",
+    "order": 5
+   },
+   {
+    "tip": "Presiona las tapas con la prensa durante 24 horas para que el pegamento cure correctamente.",
+    "title": "Remate y tapas",
+    "instruction": "Las tapas de cartón grueso se adhieren posteriormente con pegamento PVA sobre los nervios. Los nervios sobresalen ligeramente y se pegan a las tapas desde adentro.",
+    "order": 6
+   }
+  ],
+  "common_errors": [
+   {
+    "error": "Los nervios se mueven mientras se cose",
+    "solution": "Fija los nervios con una gota de pegamento en sus extremos antes de coser. Una vez la costura los rodea, ya no se moverán."
+   },
+   {
+    "error": "El lomo queda redondeado o irregular",
+    "solution": "Usa la prensa durante toda la costura. Sin prensa es casi imposible mantener el bloque de cuadernillos recto con tantos nervios."
+   }
+  ],
+  "tips": "La Costura a la Greca es la base de la encuadernación en piel clásica. Si quieres dar el siguiente paso, aprende a cubrir el lomo con piel o tela una vez terminada la costura. Los nervios quedarán como bultos decorativos visibles bajo el material de cubierta."
+ },
+ {
+  "id": "6a1977032b313b6a661fa6a4",
+  "name": "Costura Alternada / Oruga (Caterpillar Stitch)",
+  "description": "5–10+ cuadernillos, 4–8 agujeros. El hilo alterna entre cuadernillos 'robando' perforaciones: impares con hilo–espacio–hilo, pares con espacio–hilo–espacio. Lomo muy decorativo.",
+  "category": "sewing",
+  "difficulty": "hard",
+  "estimated_cost": "$4-7",
+  "build_time": "2.5 horas",
+  "materials": [
+   {
+    "name": "Hilo encerado de dos colores contrastantes",
+    "quantity": "~300 cm por color",
+    "notes": "El contraste de color potencia el efecto 'oruga'"
+   },
+   {
+    "name": "2 agujas",
+    "quantity": "2",
+    "notes": ""
+   },
+   {
+    "name": "8 cuadernillos",
+    "quantity": "8",
+    "notes": "Número par recomendado para el patrón alternado"
+   },
+   {
+    "name": "Tapas de cartón",
+    "quantity": "2",
+    "notes": ""
+   },
+   {
+    "name": "Tabla de patrones impresa",
+    "quantity": "1",
+    "notes": "Dibuja el patrón hilo/espacio antes de empezar para no perder el hilo (literalmente)"
+   }
+  ],
+  "steps": [
+   {
+    "tip": "Sin el diagrama es muy fácil perderse. Este paso previo es obligatorio para principiantes.",
+    "title": "Planificar el patrón antes de coser",
+    "instruction": "Dibuja en papel la secuencia de agujeros para cuadernillos impares (hilo–espacio–hilo–espacio) y pares (espacio–hilo–espacio–hilo). Consulta este diagrama mientras coses.",
+    "order": 1
+   },
+   {
+    "tip": "",
+    "title": "Perforar todos los cuadernillos",
+    "instruction": "Perfora 6 agujeros por cuadernillo: los mismos para todos, usando plantilla.",
+    "order": 2
+   },
+   {
+    "tip": "Los 'espacios sin hilo' son agujeros que existen en el cuadernillo pero el hilo los salta por fuera.",
+    "title": "Coser cuadernillos impares",
+    "instruction": "Cose los cuadernillos impares con el primer color siguiendo el patrón: agujero 1 (hilo), agujero 2 (espacio sin hilo), agujero 3 (hilo), agujero 4 (espacio), etc.",
+    "order": 3
+   },
+   {
+    "tip": "Al mirar el lomo, los dos colores deben parecer encajar como piezas de puzzle.",
+    "title": "Intercalar cuadernillos pares",
+    "instruction": "Con el segundo color, intercala los cuadernillos pares. Su patrón es el inverso: los agujeros que en los impares tenían hilo, en los pares están vacíos y viceversa.",
+    "order": 4
+   },
+   {
+    "tip": "Si los dos hilos nunca se encuentran en el lomo, algo está mal. Revisa el patrón impar/par.",
+    "title": "Crear los enlaces de cadeneta",
+    "instruction": "En los agujeros donde hilo par e hilo impar coinciden en el lomo exterior, enlázalos con una cadeneta. Esto es lo que crea el efecto visual 'oruga'.",
+    "order": 5
+   },
+   {
+    "tip": "",
+    "title": "Remate final",
+    "instruction": "Remata ambos hilos con nudos dobles separados. Escóndelos en el interior de sus respectivos cuadernillos.",
+    "order": 6
+   }
+  ],
+  "common_errors": [
+   {
+    "error": "El patrón impar/par se pierde a mitad del libro",
+    "solution": "Si pierdes el hilo del patrón, para. Cuenta los agujeros desde el inicio para verificar en qué posición estás. Nunca 'improvises' la siguiente posición."
+   },
+   {
+    "error": "Los dos colores no se enlazan correctamente",
+    "solution": "Los enlaces sólo funcionan si el patrón impar y par son exactamente inversos. Verifica tu diagrama inicial; un error en la planificación se multiplica en la ejecución."
+   }
+  ],
+  "tips": "La Costura Oruga da nombre al patrón porque el lomo, visto de cerca, parece el cuerpo segmentado de una oruga. Con hilo verde y negro sobre un lomo de cuadernillos blancos, el efecto es impresionante."
+ },
+ {
+  "id": "6a1977032b313b6a661fa6a3",
+  "name": "Costura de Escapulario (Scapular Stitch)",
+  "description": "3–6 cuadernillos, 6 agujeros. Combina 2 puntadas largas centrales con cadenetas laterales enlazadas entre cuadernillos. Usada en libros de música y breviarios históricos.",
+  "category": "sewing",
+  "difficulty": "hard",
+  "estimated_cost": "$3-6",
+  "build_time": "2 horas",
+  "materials": [
+   {
+    "name": "Hilo encerado resistente",
+    "quantity": "~250 cm por cuadernillo",
+    "notes": "Necesitarás más hilo que en costuras anteriores"
+   },
+   {
+    "name": "2 agujas",
+    "quantity": "2",
+    "notes": ""
+   },
+   {
+    "name": "4–6 cuadernillos de 10 hojas",
+    "quantity": "4-6",
+    "notes": ""
+   },
+   {
+    "name": "Tapas de cartón",
+    "quantity": "2",
+    "notes": ""
+   },
+   {
+    "name": "Punzón",
+    "quantity": "1",
+    "notes": ""
+   }
+  ],
+  "steps": [
+   {
+    "tip": "El par central es lo que diferencia el Escapulario: esas 2 puntadas largas son el elemento visual distintivo.",
+    "title": "Marcar 6 agujeros en patrón específico",
+    "instruction": "Los 6 agujeros tienen una disposición especial: 2 en los extremos (cabeza/pie), 2 en el centro (separados 1 cm entre sí), y 1 entre los extremos y el centro por cada lado.",
+    "order": 1
+   },
+   {
+    "tip": "Tira con mucha firmeza: estas puntadas soportarán tensión adicional en los pasos siguientes.",
+    "title": "Coser las 2 puntadas largas centrales",
+    "instruction": "Empieza desde fuera por el agujero central inferior. Entra, recorre el interior del cuadernillo y sal por el central superior. Este recorrido crea las 2 puntadas largas visibles en el lomo.",
+    "order": 2
+   },
+   {
+    "tip": "Las cadenetas laterales enmarcan las puntadas centrales. Deben quedar simétricas.",
+    "title": "Coser las cadenetas laterales",
+    "instruction": "Con el hilo que sale del central superior, baja por el exterior del lomo formando cadenetas en los agujeros laterales y los extremos, igual que en la Cadeneta básica.",
+    "order": 3
+   },
+   {
+    "tip": "Esta independencia central/lateral es lo más complejo del Escapulario. Ve despacio y verifica cada enlace.",
+    "title": "Enlazar con el cuadernillo siguiente",
+    "instruction": "Al llegar al cuadernillo siguiente, las cadenetas laterales se enlazan al cuadernillo anterior pero las puntadas centrales se cosen de forma independiente.",
+    "order": 4
+   },
+   {
+    "tip": "",
+    "title": "Remate",
+    "instruction": "Al terminar el último cuadernillo, remata las cadenetas laterales con nudos dobles y pasa los cabos centrales hacia el interior.",
+    "order": 5
+   }
+  ],
+  "common_errors": [
+   {
+    "error": "Las puntadas centrales y las cadenetas laterales se enredan",
+    "solution": "Trabaja primero las puntadas centrales hasta terminar el cuadernillo, y luego las cadenetas laterales. No mezcles los dos elementos en el mismo movimiento."
+   },
+   {
+    "error": "El patrón central no es visible en el lomo",
+    "solution": "Las puntadas largas centrales deben estar bien tirantes para ser visibles. Si quedan flojas, des-cose y vuelve a tirar con más tensión."
+   }
+  ],
+  "tips": "El Escapulario tiene una estética muy medieval y clásica. Si usas pergamino o papel verjurado para los cuadernillos y tapas de cuero o papel jaspeado, el resultado parece un libro histórico auténtico."
+ },
+ {
+  "id": "6a1977032b313b6a661fa6a2",
+  "name": "Cruzada Francesa (French Crosslink)",
+  "description": "4–8 cuadernillos, 6 agujeros por cuadernillo. El hilo alterna entre cuadernillos pares e impares cruzándose en el lomo, creando un patrón visual complejo y elegante.",
+  "category": "sewing",
+  "difficulty": "medium",
+  "estimated_cost": "$3-5",
+  "build_time": "2 horas",
+  "materials": [
+   {
+    "name": "Hilo encerado de dos colores",
+    "quantity": "~200 cm por color",
+    "notes": "El cruce de colores potencia el patrón"
+   },
+   {
+    "name": "2 agujas de encuadernación",
+    "quantity": "2",
+    "notes": "Una para cada color"
+   },
+   {
+    "name": "6 cuadernillos de 8 hojas",
+    "quantity": "6",
+    "notes": ""
+   },
+   {
+    "name": "Tapas de cartón 2mm",
+    "quantity": "2",
+    "notes": ""
+   },
+   {
+    "name": "Punzón y regla",
+    "quantity": "1 de cada",
+    "notes": "Para marcar exactamente 6 agujeros por cuadernillo"
+   }
+  ],
+  "steps": [
+   {
+    "tip": "En la Cruzada Francesa la posición exacta de los agujeros interiores determina el aspecto del cruce. Usa siempre la misma plantilla.",
+    "title": "Marcar 6 agujeros por cuadernillo",
+    "instruction": "Cada cuadernillo necesita exactamente 6 agujeros: 2 en los extremos (cabeza/pie) y 4 equidistantes en el interior.",
+    "order": 1
+   },
+   {
+    "tip": "Deja los cuadernillos pares sin coser por ahora; los coserás en el paso siguiente intercalándolos.",
+    "title": "Coser cuadernillos impares (1, 3, 5...)",
+    "instruction": "Con el primer color, cose sólo los cuadernillos impares: entra y sal por sus 6 agujeros siguiendo el patrón básico de Long Stitch.",
+    "order": 2
+   },
+   {
+    "tip": "El cruce es el paso clave: imagina que 'atas' los dos cuadernillos entre sí en cada punto de cruce.",
+    "title": "Intercalar y coser cuadernillos pares",
+    "instruction": "Con el segundo color, intercala los cuadernillos pares entre los impares. Cose los pares pero en cada agujero intermedio cruza el hilo por encima del hilo del cuadernillo impar adyacente.",
+    "order": 3
+   },
+   {
+    "tip": "Si el cruce queda levantado, el hilo está demasiado suelto. Si el lomo se curva, está demasiado tenso.",
+    "title": "Ajustar la tensión del cruce",
+    "instruction": "Después de cada cruce, tira ambos hilos hacia lados opuestos para apretar el enlace. El cruce debe quedar plano contra el lomo.",
+    "order": 4
+   },
+   {
+    "tip": "El remate en la Cruzada Francesa debe ser casi invisible. Pasa los cabos entre cuadernillos antes de anudar.",
+    "title": "Remate y tapas",
+    "instruction": "Cose las tapas con el mismo patrón cruzado, integrándolas al patrón visual. Remata con nudos dobles en ambos colores.",
+    "order": 5
+   }
+  ],
+  "common_errors": [
+   {
+    "error": "El patrón de cruce no es uniforme",
+    "solution": "Practica el gesto de cruce en papel antes. La uniformidad depende de que el cruce siempre ocurra en el mismo agujero y con la misma tensión."
+   },
+   {
+    "error": "Los cuadernillos pares e impares no se alinean",
+    "solution": "Al intercalar los pares, verifica que todos los agujeros están alineados antes de coser. Un ligero desplazamiento arruina el patrón cruzado."
+   }
+  ],
+  "tips": "Esta costura queda espectacular con hilo metálico dorado o plateado para el color secundario. Los libros de música y álbumes de fotos son el uso ideal: el lomo cruzado da rigidez adicional que mantiene el libro cerrado de forma natural."
+ },
+ {
+  "id": "6a1977032b313b6a661fa6a1",
+  "name": "Coptic Stitch (Costura Copta)",
+  "description": "4–10+ cuadernillos, 4–8 agujeros por cuadernillo. Lomo completamente expuesto con nudos decorativos. El libro se abre completamente plano. La costura artesanal más versátil.",
+  "category": "sewing",
+  "difficulty": "medium",
+  "estimated_cost": "$3-6",
+  "build_time": "90 min",
+  "materials": [
+   {
+    "name": "Hilo encerado resistente (nº 25–35)",
+    "quantity": "~150 cm por cuadernillo",
+    "notes": "Usa hilo grueso: será muy visible"
+   },
+   {
+    "name": "2 agujas de encuadernación",
+    "quantity": "2",
+    "notes": "La costura Copta se hace con dos agujas simultáneas"
+   },
+   {
+    "name": "5–8 cuadernillos",
+    "quantity": "5-8",
+    "notes": "De 8–10 hojas cada uno"
+   },
+   {
+    "name": "2 tapas de cartón (cartulina 2mm)",
+    "quantity": "2",
+    "notes": "Del mismo tamaño que los cuadernillos"
+   },
+   {
+    "name": "Punzón",
+    "quantity": "1",
+    "notes": ""
+   },
+   {
+    "name": "Prensa o tablero con pinzas",
+    "quantity": "1",
+    "notes": "Para mantener los cuadernillos alineados"
+   }
+  ],
+  "steps": [
+   {
+    "tip": "Las tapas deben sobresalir 2–3 mm por los tres lados (cabeza, pie y canal) pero no por el lomo.",
+    "title": "Preparar tapas y cuadernillos",
+    "instruction": "Perfora las tapas y todos los cuadernillos con la misma plantilla: 4–6 agujeros equidistantes en el lomo.",
+    "order": 1
+   },
+   {
+    "tip": "Este primer paso 'ancla' la tapa al cuadernillo. Tira firme pero sin rasgar.",
+    "title": "Coser la tapa anterior al primer cuadernillo",
+    "instruction": "Enhebra dos agujas en los extremos de un hilo largo. Pasa ambas agujas desde dentro del cuadernillo hacia fuera por los agujeros extremos. Luego pásalas por los agujeros de la tapa desde dentro hacia fuera.",
+    "order": 2
+   },
+   {
+    "tip": "Mantén la misma tensión en ambas agujas para que los nudos queden simétricos.",
+    "title": "Coser el primer cuadernillo completo",
+    "instruction": "Con las dos agujas yendo en sentidos opuestos, cose todos los agujeros del cuadernillo. Al llegar al extremo opuesto, ambas agujas deben coincidir.",
+    "order": 3
+   },
+   {
+    "tip": "Los nudos coptos son lo que hace a esta costura reconocible. Deben quedar apretados y visibles en el lomo.",
+    "title": "Enlazar el segundo cuadernillo con cadeneta Copta",
+    "instruction": "Coloca el segundo cuadernillo. Pasa cada aguja por el agujero correspondiente del nuevo cuadernillo y luego forma una cadeneta enrollando el hilo alrededor del enlace del cuadernillo anterior.",
+    "order": 4
+   },
+   {
+    "tip": "Comprueba regularmente que el bloque de cuadernillos esté recto y que los nudos del lomo sean uniformes.",
+    "title": "Continuar con todos los cuadernillos",
+    "instruction": "Repite el proceso de costura + cadeneta Copta para cada cuadernillo hasta el último.",
+    "order": 5
+   },
+   {
+    "tip": "Esconde los cabos de hilo entre la tapa y el primer/último cuadernillo.",
+    "title": "Coser la tapa posterior",
+    "instruction": "Cose la tapa posterior igual que la anterior: enlaza con el último cuadernillo mediante cadenetas Coptas y remata con un nudo doble.",
+    "order": 6
+   }
+  ],
+  "common_errors": [
+   {
+    "error": "Los nudos coptos quedan por dentro del lomo",
+    "solution": "Los nudos deben formarse FUERA del lomo, no dentro. Revisa que siempre pasas la aguja desde dentro hacia fuera antes de hacer el enlace."
+   },
+   {
+    "error": "El libro no abre completamente plano",
+    "solution": "El Coptic Stitch debería abrir completamente plano. Si no lo hace, el hilo está demasiado tenso. Afloja ligeramente la tensión en los próximos cuadernillos."
+   },
+   {
+    "error": "Las dos agujas se enredan entre sí",
+    "solution": "Trabaja las dos agujas alternadamente: primero una completamente hasta el siguiente agujero, luego la otra. No muevas ambas a la vez."
+   }
+  ],
+  "tips": "El Coptic Stitch permite combinar múltiples colores de hilo cambiando el hilo entre cuadernillos. También puedes variar el número de agujeros: más agujeros = patrón más fino y denso; menos agujeros = patrón más abierto y rústico."
+ },
+ {
+  "id": "6a1977032b313b6a661fa6a0",
+  "name": "Cadeneta (Catenary Stitch)",
+  "description": "3–6 cuadernillos, 4–8 agujeros. El hilo forma cadenas visibles en los extremos del lomo al enlazar cada cuadernillo con el anterior. Resultado decorativo y elegante.",
+  "category": "sewing",
+  "difficulty": "medium",
+  "estimated_cost": "$2-4",
+  "build_time": "60 min",
+  "materials": [
+   {
+    "name": "Hilo encerado fino (nº 18–20)",
+    "quantity": "~100 cm por cuadernillo",
+    "notes": "El grosor del hilo afecta al aspecto de las cadenetas"
+   },
+   {
+    "name": "Aguja de encuadernación",
+    "quantity": "1",
+    "notes": ""
+   },
+   {
+    "name": "4–6 cuadernillos",
+    "quantity": "4-6",
+    "notes": "De 8–12 hojas cada uno"
+   },
+   {
+    "name": "Punzón",
+    "quantity": "1",
+    "notes": ""
+   },
+   {
+    "name": "Plantilla de perforación",
+    "quantity": "1",
+    "notes": "Cartón con los agujeros marcados para uniformidad"
+   }
+  ],
+  "steps": [
+   {
+    "tip": "Para la Cadeneta, los agujeros extremos son los más importantes: son donde se forman las cadenas.",
+    "title": "Perforar todos los cuadernillos",
+    "instruction": "Usa una plantilla de cartón para marcar y perforar 4–6 agujeros idénticos en todos los cuadernillos.",
+    "order": 1
+   },
+   {
+    "tip": "Tira el hilo con tensión constante.",
+    "title": "Coser el primer cuadernillo (sin cadeneta)",
+    "instruction": "El primer cuadernillo se cose igual que el Pamphlet Stitch básico: entra y sale por todos los agujeros. No hay cadeneta en el primero.",
+    "order": 2
+   },
+   {
+    "tip": "La cadeneta es como un pequeño lazo que enlaza los dos cuadernillos. Tira suave para no romper el hilo anterior.",
+    "title": "Coser el segundo cuadernillo con cadeneta",
+    "instruction": "Al llegar al agujero extremo, antes de entrar en el cuadernillo, pasa la aguja por debajo del hilo del cuadernillo anterior (formando la cadeneta) y luego entra en el agujero.",
+    "order": 3
+   },
+   {
+    "tip": "Mira el lomo con frecuencia para verificar que las cadenetas se estén formando correctamente.",
+    "title": "Repetir en todos los cuadernillos",
+    "instruction": "Para cada nuevo cuadernillo, repite el proceso: cose normalmente por los agujeros interiores y forma cadeneta en los agujeros extremos con el cuadernillo inmediatamente anterior.",
+    "order": 4
+   },
+   {
+    "tip": "Esconde el nudo pasándolo hacia el interior del cuadernillo con la aguja.",
+    "title": "Remate final",
+    "instruction": "Al terminar el último cuadernillo, haz una cadeneta adicional en el último agujero y remata con un nudo doble.",
+    "order": 5
+   }
+  ],
+  "common_errors": [
+   {
+    "error": "Las cadenetas quedan flojas o irregulares",
+    "solution": "La tensión al tirar las cadenetas debe ser igual siempre. Practica el gesto de 'lazo' en papel de prueba antes de coser el libro real."
+   },
+   {
+    "error": "Se cose la cadeneta hacia el lado equivocado",
+    "solution": "Las cadenetas siempre se forman en el exterior del lomo. Si el libro está abierto frente a ti con el lomo hacia arriba, la aguja siempre pasa por encima del hilo anterior, no por debajo."
+   }
+  ],
+  "tips": "Para un efecto visual más llamativo, combina dos colores de hilo alternando cuadernillos. Las cadenetas quedarán bicolor y serán el elemento decorativo principal del libro."
+ },
+ {
+  "id": "6a1977032b313b6a661fa69f",
+  "name": "Long Stitch (Puntada Larga)",
+  "description": "2–5 cuadernillos, 4–6 agujeros. La costura queda visible en el lomo formando puntadas rectas decorativas. Un clásico artesanal con mucha personalidad.",
+  "category": "sewing",
+  "difficulty": "easy",
+  "estimated_cost": "$2-4",
+  "build_time": "45 min",
+  "materials": [
+   {
+    "name": "Hilo encerado de color",
+    "quantity": "~80 cm por cuadernillo",
+    "notes": "El color se verá en el lomo"
+   },
+   {
+    "name": "Aguja de encuadernación",
+    "quantity": "1",
+    "notes": "Punta roma"
+   },
+   {
+    "name": "3–5 cuadernillos de 8–10 hojas",
+    "quantity": "3-5",
+    "notes": "Todos del mismo tamaño"
+   },
+   {
+    "name": "Punzón",
+    "quantity": "1",
+    "notes": ""
+   },
+   {
+    "name": "Tablero de trabajo o almohadilla de corte",
+    "quantity": "1",
+    "notes": "Para perforar sin dañar la mesa"
+   }
+  ],
+  "steps": [
+   {
+    "tip": "Numerar los cuadernillos evita errores de orden al coser.",
+    "title": "Preparar y apilar los cuadernillos",
+    "instruction": "Dobla y prensa todos los cuadernillos. Apílalos en orden numerándolos con lápiz en la portada.",
+    "order": 1
+   },
+   {
+    "tip": "Usa una plantilla de cartón con los 4 agujeros marcados para que todos los cuadernillos sean idénticos.",
+    "title": "Marcar y perforar 4 agujeros por cuadernillo",
+    "instruction": "En cada cuadernillo marca 4 agujeros en el pliegue: a 1.5 cm de cada extremo y dos más equidistantes en el interior. Perfora uno por uno.",
+    "order": 2
+   },
+   {
+    "tip": "Deja un cabo de 8 cm al inicio para el nudo final.",
+    "title": "Coser el primer cuadernillo",
+    "instruction": "Empieza desde fuera por el agujero inferior. Entra y sale por todos los agujeros terminando fuera en el agujero superior.",
+    "order": 3
+   },
+   {
+    "tip": "En el Long Stitch clásico el hilo pasa directamente por los agujeros sin enlazar el cuadernillo anterior.",
+    "title": "Enlazar con el segundo cuadernillo",
+    "instruction": "Coloca el segundo cuadernillo encima. Entra por su agujero superior desde fuera. Cose hacia abajo pasando por todos sus agujeros.",
+    "order": 4
+   },
+   {
+    "tip": "Comprueba al terminar cada cuadernillo que el lomo esté plano y los cuadernillos bien alineados.",
+    "title": "Continuar con los cuadernillos restantes",
+    "instruction": "Repite el proceso con cada cuadernillo, alternando la dirección (arriba–abajo, abajo–arriba) para que el hilo sea continuo.",
+    "order": 5
+   },
+   {
+    "tip": "Puedes dejar los cabos un poco más largos como detalle decorativo si usas hilo de colores.",
+    "title": "Anudar al terminar",
+    "instruction": "Al terminar el último cuadernillo, haz un nudo con el cabo inicial y el final. Córtalos a 5 mm del nudo.",
+    "order": 6
+   }
+  ],
+  "common_errors": [
+   {
+    "error": "Los cuadernillos se tuercen al coser",
+    "solution": "Coloca el bloque de cuadernillos en una prensa de encuadernación o entre dos tablas con gomas elásticas mientras coses."
+   },
+   {
+    "error": "El patrón de puntadas en el lomo no es uniforme",
+    "solution": "Usa siempre la misma plantilla de agujeros para todos los cuadernillos. Las variaciones de posición rompen el patrón visual."
+   }
+  ],
+  "tips": "El Long Stitch admite muchas variaciones decorativas: puntadas en diagonal, en zigzag o combinando dos colores de hilo. Una vez que domines el patrón básico, experimenta con patrones más elaborados."
+ },
+ {
+  "id": "6a1977032b313b6a661fa69e",
+  "name": "Limp Binding (Encuadernación simple)",
+  "description": "1–2 cuadernillos, 3–5 agujeros. Costura sencilla para cuadernos delgados y diarios. El hilo queda oculto y el resultado es muy limpio.",
+  "category": "sewing",
+  "difficulty": "easy",
+  "estimated_cost": "$1-3",
+  "build_time": "30 min",
+  "materials": [
+   {
+    "name": "Hilo encerado",
+    "quantity": "~60 cm",
+    "notes": "Por cuadernillo"
+   },
+   {
+    "name": "Aguja de encuadernación",
+    "quantity": "1",
+    "notes": "Punta roma"
+   },
+   {
+    "name": "2 cuadernillos de 8 hojas",
+    "quantity": "2",
+    "notes": "Doblados y bien prensados"
+   },
+   {
+    "name": "Punzón",
+    "quantity": "1",
+    "notes": "Para perforar"
+   },
+   {
+    "name": "Regla y lápiz",
+    "quantity": "1 de cada",
+    "notes": "Para marcar posiciones de agujeros"
+   }
+  ],
+  "steps": [
+   {
+    "tip": "Presiona bien los pliegues con un hueso para que no se abran solos.",
+    "title": "Preparar los cuadernillos",
+    "instruction": "Dobla y prensa cada cuadernillo por separado. Colócalos uno encima del otro alineando los lomos.",
+    "order": 1
+   },
+   {
+    "tip": "Un compás o regla graduada ayuda a distribuir los puntos con precisión.",
+    "title": "Marcar 5 agujeros",
+    "instruction": "Marca 5 puntos en el lomo: uno en cada extremo (a 1.5 cm), uno en el centro, y dos intermedios equidistantes.",
+    "order": 2
+   },
+   {
+    "tip": "Sujeta con un clip para que no se muevan mientras perforas.",
+    "title": "Perforar todos los cuadernillos juntos",
+    "instruction": "Alinea los cuadernillos y perfora los 5 agujeros atravesando ambos a la vez para que los agujeros coincidan perfectamente.",
+    "order": 3
+   },
+   {
+    "tip": "Tira el hilo uniformemente en cada pasada para que la tensión sea constante.",
+    "title": "Coser de extremo a extremo",
+    "instruction": "Empieza por el agujero inferior desde fuera. Cose hacia arriba pasando por todos los agujeros en zigzag (fuera–dentro–fuera). Termina en el agujero superior.",
+    "order": 4
+   },
+   {
+    "tip": "Al terminar deberías ver una línea continua de hilo en el lomo interior.",
+    "title": "Volver y completar el patrón",
+    "instruction": "Regresa cosiendo en sentido contrario, llenando los agujeros que quedaron vacíos en la pasada anterior. Termina donde empezaste.",
+    "order": 5
+   },
+   {
+    "tip": "Un nudo de cirujano (doble) es más seguro que un nudo simple.",
+    "title": "Anudar y cortar",
+    "instruction": "Haz un nudo con los dos cabos de hilo y córtalos dejando 1 cm. Mete el nudo hacia dentro si sobresale.",
+    "order": 6
+   }
+  ],
+  "common_errors": [
+   {
+    "error": "Los agujeros de los dos cuadernillos no coinciden",
+    "solution": "Perfora siempre los cuadernillos juntos y sujetos, nunca por separado. Si ya están perforados mal, usa el punzón para ampliar levemente los agujeros desalineados."
+   },
+   {
+    "error": "El hilo hace bulto en el lomo exterior",
+    "solution": "Asegúrate de que el hilo entra y sale limpiamente por cada agujero sin acumularse. Usa aguja del grosor adecuado al hilo."
+   }
+  ],
+  "tips": "Si quieres dar más rigidez, añade una cubierta de cartulina gruesa (240 g) cosida junto a los cuadernillos. Esto convierte el Limp Binding en un pequeño cuaderno con tapa."
+ },
+ {
+  "id": "6a1977032b313b6a661fa69d",
+  "name": "Pamphlet Stitch (Costura de folleto)",
+  "description": "La costura más básica: 1 cuadernillo, 3 agujeros en el lomo. El hilo queda dentro y el libro se cierra limpiamente. Ideal para tu primer proyecto.",
+  "category": "sewing",
+  "difficulty": "easy",
+  "estimated_cost": "$1-2",
+  "build_time": "20 min",
+  "materials": [
+   {
+    "name": "Hilo de encuadernación o hilo encerado",
+    "quantity": "~40 cm",
+    "notes": "3 veces la altura del libro"
+   },
+   {
+    "name": "Aguja de encuadernación",
+    "quantity": "1",
+    "notes": "Con punta roma"
+   },
+   {
+    "name": "Cuadernillo de 8–16 hojas dobladas",
+    "quantity": "1",
+    "notes": "Papel de 80–90 g"
+   },
+   {
+    "name": "Punzón o aguja gruesa",
+    "quantity": "1",
+    "notes": "Para perforar los agujeros"
+   },
+   {
+    "name": "Regla metálica",
+    "quantity": "1",
+    "notes": "Para marcar posiciones"
+   }
+  ],
+  "steps": [
+   {
+    "tip": "No superes 8 hojas (16 páginas) por cuadernillo o el lomo quedará muy grueso.",
+    "title": "Preparar el cuadernillo",
+    "instruction": "Dobla las hojas por la mitad y anida unas dentro de otras formando un cuadernillo. Alisa bien el pliegue con un hueso de plegado.",
+    "order": 1
+   },
+   {
+    "tip": "Usa una regla para que los agujeros queden perfectamente alineados.",
+    "title": "Marcar los 3 agujeros",
+    "instruction": "Abre el cuadernillo por el centro. Marca 3 puntos en el pliegue: uno en el centro exacto, y los otros dos a 1.5–2 cm de cada extremo.",
+    "order": 2
+   },
+   {
+    "tip": "Coloca una goma de borrar o trozo de corcho detrás para que el punzón no rasque la mesa.",
+    "title": "Perforar los agujeros",
+    "instruction": "Con el punzón, perfora los 3 puntos marcados atravesando todas las hojas a la vez. Mantén el punzón perpendicular al papel.",
+    "order": 3
+   },
+   {
+    "tip": "Ese cabo suelto servirá para el nudo final.",
+    "title": "Coser: entrar por el centro",
+    "instruction": "Enhebra la aguja. Introduce la aguja desde FUERA hacia DENTRO por el agujero central. Deja un cabo de 5 cm fuera.",
+    "order": 4
+   },
+   {
+    "tip": "Tira el hilo con firmeza pero sin romper el papel.",
+    "title": "Coser: pasar al agujero superior",
+    "instruction": "Desde dentro, saca la aguja por el agujero superior (hacia fuera del lomo).",
+    "order": 5
+   },
+   {
+    "tip": "El hilo debe pasar por el lado opuesto del cabo que dejaste en el paso 4.",
+    "title": "Coser: volver al centro y bajar al inferior",
+    "instruction": "Vuelve a entrar por el central (dentro) y luego sal por el agujero inferior (fuera).",
+    "order": 6
+   },
+   {
+    "tip": "El nudo debe quedar en el interior del cuadernillo, invisible desde fuera.",
+    "title": "Volver al centro y anudar",
+    "instruction": "Entra de nuevo por el agujero central. Ahora tienes dos cabos en el interior a cada lado del hilo largo. Haz un nudo cuadrado con ambos cabos.",
+    "order": 7
+   }
+  ],
+  "common_errors": [
+   {
+    "error": "El nudo queda en el exterior del lomo",
+    "solution": "Asegúrate de entrar la aguja desde fuera hacia dentro en el primer paso. El nudo final siempre se hace por dentro."
+   },
+   {
+    "error": "Las hojas se desalinean al coser",
+    "solution": "Sujeta el cuadernillo con un clip antes de perforar y coser. Retira el clip sólo cuando termines."
+   },
+   {
+    "error": "El hilo se rompe al tirar",
+    "solution": "Usa hilo encerado o encerado tú mismo pasando el hilo por cera de abeja. Esto lo refuerza y evita enredos."
+   }
+  ],
+  "tips": "El Pamphlet Stitch es la base de todas las costuras más complejas. Practica hasta que te salga fluido antes de pasar a las siguientes. Puedes usar esta costura para hacer pequeñas libretas de notas con tan solo 3 hojas dobladas."
+ },
+ {
+  "id": "6a19755feaee1fc4835e8f49",
+  "name": "Guía de corte en L",
+  "description": "Una tabla de corte con un borde en forma de L que sobresale verticalmente. El papel o cartón se apoya contra el borde elevado, que actúa como guía automática para que el cúter siempre corte perfectamente recto, sin necesidad de medir ni marcar antes.",
+  "category": "cutting",
+  "difficulty": "easy",
+  "estimated_cost": "$4-8",
+  "build_time": "30 min",
+  "materials": [
+   {
+    "name": "Tablero MDF o contrachapado (40×30 cm)",
+    "quantity": "1",
+    "notes": "Grosor 9-12mm, la base de la guía"
+   },
+   {
+    "name": "Listón de madera (40×4×2 cm)",
+    "quantity": "1",
+    "notes": "Pino o MDF, será el borde guía vertical"
+   },
+   {
+    "name": "Tornillos para madera 3×25mm",
+    "quantity": "6",
+    "notes": "Para fijar el listón a la base"
+   },
+   {
+    "name": "Pegamento PVA (cola de carpintero)",
+    "quantity": "Pequeña cantidad",
+    "notes": "Para reforzar la unión"
+   },
+   {
+    "name": "Lija grano 120",
+    "quantity": "1 trozo",
+    "notes": "Para alisar bordes y superficies"
+   },
+   {
+    "name": "Escuadra metálica",
+    "quantity": "1",
+    "notes": "Para verificar el ángulo de 90°"
+   }
+  ],
+  "steps": [
+   {
+    "tip": "Una base lisa evita que el material se enganche al deslizarlo.",
+    "title": "Preparar la base",
+    "instruction": "Lija todas las caras del tablero hasta que estén lisas y sin astillas. Presta especial atención a los bordes.",
+    "order": 1
+   },
+   {
+    "tip": "Si el listón no es recto, el corte nunca lo será. Descarta los que estén combados.",
+    "title": "Preparar el listón guía",
+    "instruction": "Lija el listón por todos sus lados. Comprueba con una regla que la cara larga esté completamente recta, sin combas.",
+    "order": 2
+   },
+   {
+    "tip": "El listón debe quedar en el borde, no en el centro, para dejar espacio de corte.",
+    "title": "Marcar la posición del listón",
+    "instruction": "Coloca el listón a lo largo de uno de los bordes largos de la base (borde izquierdo si eres diestro). Marca con lápiz su posición exacta.",
+    "order": 3
+   },
+   {
+    "tip": "Este paso es el más importante: un milímetro de error aquí se multiplica a lo largo del corte.",
+    "title": "Verificar el ángulo recto",
+    "instruction": "Con la escuadra metálica, comprueba que el listón forme exactamente 90° con la superficie de la base antes de fijar nada.",
+    "order": 4
+   },
+   {
+    "tip": "Aprieta los tornillos de forma progresiva, alternando de extremo a extremo, para que el pegamento distribuya la presión uniformemente.",
+    "title": "Pegar y fijar el listón",
+    "instruction": "Aplica PVA en la cara inferior del listón, colócalo en la posición marcada y atorníllalo desde abajo con los 6 tornillos, uno cada 7 cm aproximadamente.",
+    "order": 5
+   },
+   {
+    "tip": "Si el corte de prueba sale recto, la guía está lista. Si se desvía, revisa si el listón se movió al apretar los tornillos.",
+    "title": "Dejar secar y verificar",
+    "instruction": "Deja secar el pegamento 2 horas. Luego comprueba de nuevo el ángulo con la escuadra y haz un corte de prueba en papel de desecho.",
+    "order": 6
+   }
+  ],
+  "common_errors": [
+   {
+    "error": "El listón no queda en ángulo recto con la base",
+    "solution": "Verifica el ángulo antes de que seque el pegamento. Si ya secó torcido, retira los tornillos, calienta con pistola de calor para aflojar el PVA y vuelve a colocar."
+   },
+   {
+    "error": "El cúter salta por encima del borde guía",
+    "solution": "El listón debe tener al menos 2 cm de altura. Si es más bajo, el cúter puede subirse. Añade un segundo listón encima para aumentar la altura del borde."
+   },
+   {
+    "error": "El papel o cartón se mueve al cortar",
+    "solution": "Pega una tira de lija fina (grano 150) en la cara superior de la base. La textura agarra el material y evita que se deslice."
+   },
+   {
+    "error": "Los tornillos parten la madera al apretarlos",
+    "solution": "Haz agujeros piloto con broca de 2mm antes de atornillar. Esto evita que la madera se astille, especialmente en los extremos del listón."
+   }
+  ],
+  "tips": "Para mayor precisión, marca líneas paralelas al borde guía cada centímetro directamente sobre la base con un rotulador permanente y una regla. Así podrás ver de un vistazo cuánto material sobresale antes de cortar. También puedes pegar una cinta métrica adhesiva en la base para mediciones rápidas."
+ },
+ {
+  "id": "6a190e6b667d75b90ebacce7",
+  "name": "Tabla de corte reciclada",
+  "description": "Una superficie de corte protectora hecha con materiales reciclados para proteger tu mesa de trabajo.",
+  "category": "cutting",
+  "difficulty": "easy",
+  "estimated_cost": "$0-3",
+  "build_time": "15 min",
+  "materials": [
+   {
+    "name": "Cartón gris de 3mm",
+    "quantity": "2 piezas de 40×30 cm",
+    "notes": "De cajas de embalaje gruesas"
+   },
+   {
+    "name": "Pegamento PVA",
+    "quantity": "Cantidad generosa",
+    "notes": "Cola blanca de carpintero"
+   },
+   {
+    "name": "Regla metálica",
+    "quantity": "1",
+    "notes": "Para marcar la cuadrícula"
+   }
+  ],
+  "steps": [
+   {
+    "tip": "Elimina burbujas alisando desde el centro hacia afuera.",
+    "title": "Laminar los cartones",
+    "instruction": "Aplica cola PVA generosamente sobre una pieza y pega la segunda encima, alineando los bordes.",
+    "order": 1
+   },
+   {
+    "tip": "Cuanto más peso, mejor adhesión entre capas.",
+    "title": "Prensar",
+    "instruction": "Pon peso encima (libros, ladrillos) y deja secar 12-24 horas.",
+    "order": 2
+   },
+   {
+    "tip": "Usa un color que contraste bien con el cartón.",
+    "title": "Marcar cuadrícula",
+    "instruction": "Con regla y bolígrafo, marca una cuadrícula de 1 cm en la superficie.",
+    "order": 3
+   },
+   {
+    "tip": "Haz el corte en varias pasadas suaves, no en una sola.",
+    "title": "Recortar bordes",
+    "instruction": "Con cúter y regla metálica, recorta los bordes para que queden perfectamente rectos.",
+    "order": 4
+   }
+  ],
+  "common_errors": [],
+  "tips": "No durará tanto como una tabla profesional, pero es perfecta para empezar. Reemplázala cuando los cortes la deformen mucho."
+ },
+ {
+  "id": "6a190e6b667d75b90ebacce6",
+  "name": "Aplicador de cola",
+  "description": "Un aplicador preciso para distribuir pegamento PVA de forma uniforme sobre lomos y tapas.",
+  "category": "gluing",
+  "difficulty": "easy",
+  "estimated_cost": "$1-3",
+  "build_time": "10 min",
+  "materials": [
+   {
+    "name": "Pincel plano de 2-3 cm",
+    "quantity": "1",
+    "notes": "De cerdas sintéticas, económico"
+   },
+   {
+    "name": "Frasco pequeño con tapa",
+    "quantity": "1",
+    "notes": "De vidrio o plástico, boca ancha"
+   },
+   {
+    "name": "Trozo de cartón rígido (10×5 cm)",
+    "quantity": "2-3",
+    "notes": "Para esparcir cola en áreas grandes"
+   }
+  ],
+  "steps": [
+   {
+    "tip": "Tira de las cerdas sueltas antes del primer uso.",
+    "title": "Preparar el pincel",
+    "instruction": "Remoja el pincel en agua tibia 5 minutos para suavizar las cerdas y eliminar las sueltas.",
+    "order": 1
+   },
+   {
+    "tip": "La cola muy espesa deja grumos; muy líquida no pega bien.",
+    "title": "Preparar el frasco",
+    "instruction": "Diluye PVA con un 10% de agua en el frasco. Mezcla bien hasta consistencia de crema.",
+    "order": 2
+   },
+   {
+    "tip": "Son desechables: usa una nueva cuando se empape demasiado.",
+    "title": "Cortar espátulas",
+    "instruction": "Corta trozos de cartón rígido con un borde recto y otro ligeramente redondeado.",
+    "order": 3
+   }
+  ],
+  "common_errors": [],
+  "tips": "Limpia el pincel inmediatamente después de usar con agua tibia. Si se seca, las cerdas se arruinan."
+ },
+ {
+  "id": "6a190e6b667d75b90ebacce5",
+  "name": "Regla de marcado",
+  "description": "Una regla con muescas para marcar de forma consistente las posiciones de costura en las signaturas.",
+  "category": "measuring",
+  "difficulty": "easy",
+  "estimated_cost": "$1-3",
+  "build_time": "15 min",
+  "materials": [
+   {
+    "name": "Tira de cartón grueso (30×3 cm)",
+    "quantity": "1",
+    "notes": "O cartón pluma de 5mm"
+   },
+   {
+    "name": "Regla metálica",
+    "quantity": "1",
+    "notes": "Para medir con precisión"
+   },
+   {
+    "name": "Cúter afilado",
+    "quantity": "1",
+    "notes": "Para hacer las muescas"
+   }
+  ],
+  "steps": [
+   {
+    "tip": "El cartón pluma es ideal porque es rígido y ligero.",
+    "title": "Preparar la tira",
+    "instruction": "Corta una tira de cartón grueso de 30×3 cm con bordes bien rectos.",
+    "order": 1
+   },
+   {
+    "tip": "Haz un patrón para tu tamaño de libro más común.",
+    "title": "Marcar posiciones",
+    "instruction": "Mide y marca las posiciones de las estaciones de costura que uses más a menudo (ej: a 2, 7, 15, 23, 28 cm).",
+    "order": 2
+   },
+   {
+    "tip": "Las muescas permiten marcar rápido con el punzón.",
+    "title": "Hacer muescas",
+    "instruction": "Con el cúter, haz pequeñas muescas en V en cada posición marcada, de unos 3mm de profundidad.",
+    "order": 3
+   }
+  ],
+  "common_errors": [],
+  "tips": "Haz varias reglas para diferentes tamaños de libro. Etiqueta cada una con el tamaño (A5, A4, carta, etc.)."
+ },
+ {
+  "id": "6a190e6b667d75b90ebacce4",
+  "name": "Cuna de corte",
+  "description": "Una cuna en V para sujetar el libro mientras cortas o igualas los bordes con un cúter.",
+  "category": "cutting",
+  "difficulty": "easy",
+  "estimated_cost": "$3-6",
+  "build_time": "25 min",
+  "materials": [
+   {
+    "name": "Cartón grueso o cartón gris (2mm)",
+    "quantity": "3 piezas de 25×15 cm",
+    "notes": "Resistente y rígido"
+   },
+   {
+    "name": "Cinta de embalar reforzada",
+    "quantity": "1 rollo",
+    "notes": "O cinta americana"
+   },
+   {
+    "name": "Pegamento blanco PVA",
+    "quantity": "Pequeña cantidad",
+    "notes": "Cola de carpintero"
+   }
+  ],
+  "steps": [
+   {
+    "tip": "Usa regla metálica y cúter para cortes rectos.",
+    "title": "Cortar las piezas",
+    "instruction": "Corta 3 piezas de cartón de 25×15 cm. Dos formarán los lados de la V y una será la base.",
+    "order": 1
+   },
+   {
+    "tip": "El ángulo puede variar según el tamaño de tus libros.",
+    "title": "Formar la V",
+    "instruction": "Pega los dos cartones laterales a la base formando un ángulo de unos 90° (como un libro abierto).",
+    "order": 2
+   },
+   {
+    "tip": "Aplica varias capas de cinta en la línea de pliegue.",
+    "title": "Reforzar",
+    "instruction": "Refuerza todas las uniones con cinta adhesiva por dentro y por fuera.",
+    "order": 3
+   },
+   {
+    "tip": "Pon peso encima para que mantenga la forma mientras seca.",
+    "title": "Dejar secar",
+    "instruction": "Deja secar el pegamento al menos 2 horas antes de usar.",
+    "order": 4
+   }
+  ],
+  "common_errors": [
+   {
+    "error": "La cuna se deforma con el uso y pierde la forma en V",
+    "solution": "Refuerza las esquinas internas con tiras adicionales de cartón pegadas en ángulo. Aplica varias capas de cinta americana en todas las uniones."
+   },
+   {
+    "error": "El libro se mueve al cortar",
+    "solution": "Forra el interior de la cuna con papel de lija fino (grano 150) pegado con PVA. La textura sujeta el libro sin dañarlo."
+   },
+   {
+    "error": "Los bordes del cartón se separan por la humedad del pegamento",
+    "solution": "Deja secar completamente antes de usar. Si el cartón se ondula, prensa entre libros pesados 12h mientras seca."
+   }
+  ],
+  "tips": "Puedes forrar el interior con papel de lija fino para que el libro no se resbale."
+ },
+ {
+  "id": "6a190e6b667d75b90ebacce3",
+  "name": "Telar de costura",
+  "description": "Un telar sencillo para mantener las cintas o cordeles tensos mientras coses las signaturas del libro.",
+  "category": "sewing",
+  "difficulty": "medium",
+  "estimated_cost": "$6-12",
+  "build_time": "1 hora",
+  "materials": [
+   {
+    "name": "Tabla de madera (35×15 cm)",
+    "quantity": "1",
+    "notes": "Base del telar"
+   },
+   {
+    "name": "Listón de madera (35×3×2 cm)",
+    "quantity": "2",
+    "notes": "Soportes verticales"
+   },
+   {
+    "name": "Varilla roscada M6 (35 cm)",
+    "quantity": "1",
+    "notes": "Barra transversal superior"
+   },
+   {
+    "name": "Tuercas de mariposa M6",
+    "quantity": "2",
+    "notes": "Para ajustar altura"
+   },
+   {
+    "name": "Tornillos para madera",
+    "quantity": "4",
+    "notes": "Para fijar los soportes"
+   },
+   {
+    "name": "Clavos pequeños o chinchetas",
+    "quantity": "Varios",
+    "notes": "Para sujetar las cintas"
+   }
+  ],
+  "steps": [
+   {
+    "tip": "Una base más pesada da más estabilidad.",
+    "title": "Preparar la base",
+    "instruction": "Lija la tabla base y marca la posición de los soportes verticales a 2 cm de cada extremo corto.",
+    "order": 1
+   },
+   {
+    "tip": "Usa escuadra para asegurar que queden perpendiculares.",
+    "title": "Fijar soportes",
+    "instruction": "Atornilla los listones verticales a la base, uno en cada extremo.",
+    "order": 2
+   },
+   {
+    "tip": "Haz varios agujeros a distintas alturas para ajustar.",
+    "title": "Perforar soportes",
+    "instruction": "Haz un agujero de 6mm en la parte superior de cada soporte para pasar la varilla.",
+    "order": 3
+   },
+   {
+    "tip": "La varilla debe poder subir y bajar según el grosor del libro.",
+    "title": "Instalar varilla",
+    "instruction": "Pasa la varilla por los agujeros y fija con tuercas de mariposa.",
+    "order": 4
+   },
+   {
+    "tip": "Deja las cintas con algo de tensión pero sin que se rompan.",
+    "title": "Añadir cintas",
+    "instruction": "Ata las cintas o cordeles a la varilla superior y fíjalos con chinchetas en la base.",
+    "order": 5
+   }
+  ],
+  "common_errors": [
+   {
+    "error": "Los soportes verticales no quedan rectos y el telar se tambalea",
+    "solution": "Usa una escuadra de carpintero al atornillar cada soporte. Si ya están fijos y torcidos, añade cuñas de cartón en la base para corregir el ángulo."
+   },
+   {
+    "error": "Las cintas resbalan y pierden tensión durante la costura",
+    "solution": "Clava las chinchetas en diagonal (45°) en lugar de recto. También puedes hacer una pequeña ranura con el cúter en la base para encajar la cinta."
+   },
+   {
+    "error": "La varilla roscada se dobla con libros grandes",
+    "solution": "Usa varilla de al menos 6mm de diámetro. Para libros grandes, añade un soporte central extra en la varilla."
+   },
+   {
+    "error": "Las tuercas de mariposa se aflojan solas",
+    "solution": "Añade una arandela de presión (grower) bajo cada tuerca. O aplica una gota de Loctite azul (desmontable) en la rosca."
+   }
+  ],
+  "tips": "Puedes añadir una regla o cinta métrica en la base para medir las signaturas fácilmente."
+ },
+ {
+  "id": "6a190e6b667d75b90ebacce2",
+  "name": "Plegadera de hueso (alternativa)",
+  "description": "Una plegadera hecha de materiales reciclados para marcar pliegues limpios en el papel sin dañarlo.",
+  "category": "folding",
+  "difficulty": "easy",
+  "estimated_cost": "$0-2",
+  "build_time": "20 min",
+  "materials": [
+   {
+    "name": "Cuchara de plástico grueso o palo de helado XL",
+    "quantity": "1",
+    "notes": "Material firme pero no cortante"
+   },
+   {
+    "name": "Lija fina (grano 220+)",
+    "quantity": "1 trozo",
+    "notes": "Para dar forma"
+   },
+   {
+    "name": "Papel de lija ultrafino (grano 400+)",
+    "quantity": "1 trozo",
+    "notes": "Para pulir"
+   }
+  ],
+  "steps": [
+   {
+    "tip": "Las tarjetas de crédito viejas también sirven como plegadera temporal.",
+    "title": "Elegir el material",
+    "instruction": "Selecciona una cuchara de plástico grueso o un palo de madera largo. Debe ser firme pero no afilado.",
+    "order": 1
+   },
+   {
+    "tip": "La punta sirve para esquinas, el extremo ancho para pliegues largos.",
+    "title": "Dar forma",
+    "instruction": "Con la lija de grano 220, dale forma redondeada a un extremo y más puntiaguda (pero no afilada) al otro.",
+    "order": 2
+   },
+   {
+    "tip": "Frota contra un trozo de papel: si no lo marca, está lista.",
+    "title": "Pulir",
+    "instruction": "Usa la lija ultrafina para pulir toda la superficie hasta que esté completamente lisa.",
+    "order": 3
+   },
+   {
+    "tip": "Pasa el dedo por todos los bordes para detectar imperfecciones.",
+    "title": "Suavizar bordes",
+    "instruction": "Repasa todos los bordes para eliminar cualquier aspereza que pueda dañar el papel.",
+    "order": 4
+   }
+  ],
+  "common_errors": [
+   {
+    "error": "La plegadera raya o daña el papel",
+    "solution": "El pulido es insuficiente. Repasa con lija de grano 600 o superior y prueba frotando en papel blanco: no debe dejar marca ni brillo."
+   },
+   {
+    "error": "El plástico se quiebra al dar forma",
+    "solution": "Usa plástico ABS (cucharas de plástico duro) o madera de boj/haya. Evita plásticos frágiles o muy rígidos como los transparentes."
+   },
+   {
+    "error": "La forma no es ergonómica y cansa la mano",
+    "solution": "Haz el mango más ancho en el centro. La sección de agarre debe tener al menos 12mm de diámetro para sesiones largas."
+   },
+   {
+    "error": "El extremo puntiagudo es demasiado agresivo con el papel",
+    "solution": "Suaviza más la punta con lija fina hasta que sea redondeada. La punta nunca debe tener filo."
+   }
+  ],
+  "tips": "Una plegadera bien pulida es una de las herramientas más usadas. Dedica tiempo a dejarla perfectamente lisa."
+ },
+ {
+  "id": "6a190e6b667d75b90ebacce1",
+  "name": "Punzón de encuadernación",
+  "description": "Un punzón fino para perforar las signaturas antes de coser. Hecho con un mango de madera y una aguja gruesa.",
+  "category": "sewing",
+  "difficulty": "easy",
+  "estimated_cost": "$2-4",
+  "build_time": "15 min",
+  "materials": [
+   {
+    "name": "Tapón de corcho o mango de madera",
+    "quantity": "1",
+    "notes": "De al menos 3 cm de diámetro"
+   },
+   {
+    "name": "Aguja de tapicería gruesa",
+    "quantity": "1",
+    "notes": "De acero, punta afilada"
+   },
+   {
+    "name": "Pegamento epoxi",
+    "quantity": "Pequeña cantidad",
+    "notes": "De dos componentes"
+   }
+  ],
+  "steps": [
+   {
+    "tip": "Un mango más grueso es más cómodo para sesiones largas.",
+    "title": "Preparar el mango",
+    "instruction": "Si usas corcho, córtalo en forma ergonómica. Si es madera, lija hasta que sea cómodo de agarrar.",
+    "order": 1
+   },
+   {
+    "tip": "Calienta el clavo para que penetre más fácil en el corcho.",
+    "title": "Hacer el agujero guía",
+    "instruction": "Con un clavo fino, haz un agujero piloto en el centro del mango de unos 2 cm de profundidad.",
+    "order": 2
+   },
+   {
+    "tip": "Asegúrate de que la aguja quede recta y centrada.",
+    "title": "Fijar la aguja",
+    "instruction": "Aplica epoxi en el ojo de la aguja e insértala en el agujero. Deja secar 24 horas.",
+    "order": 3
+   }
+  ],
+  "common_errors": [
+   {
+    "error": "La aguja se sale del mango al usarla",
+    "solution": "Limpia bien el agujero de polvo antes de aplicar el epoxi. Usa epoxi de 2 componentes y deja secar 24h completas, no menos."
+   },
+   {
+    "error": "La aguja queda torcida dentro del mango",
+    "solution": "Antes de que seque el epoxi, coloca el punzón en vertical apoyado en la punta y verifica la alineación desde arriba. Corrige antes de que endurezca."
+   },
+   {
+    "error": "El mango resbala al presionar",
+    "solution": "Lija el mango en círculos para crear textura. También puedes enrollar hilo encerado en la zona de agarre para mejor control."
+   },
+   {
+    "error": "La punta se dobla al perforar papel grueso",
+    "solution": "Usa una aguja de tapicería de acero inoxidable, no de aluminio. Apoya siempre el papel sobre una superficie dura (madera, cutting mat)."
+   }
+  ],
+  "tips": "Puedes hacer varios punzones con diferentes grosores de aguja para distintos tipos de papel."
+ },
+ {
+  "id": "6a190e6b667d75b90ebacce0",
+  "name": "Prensa de libros casera",
+  "description": "Una prensa sencilla hecha con tablas de madera y tornillos. Esencial para prensar las tapas y el lomo durante el secado.",
+  "category": "pressing",
+  "difficulty": "medium",
+  "estimated_cost": "$8-15",
+  "build_time": "45 min",
+  "materials": [
+   {
+    "name": "Tablas de madera (30×20 cm)",
+    "quantity": "2",
+    "notes": "MDF o contrachapado de 18mm"
+   },
+   {
+    "name": "Tornillos de mariposa M8",
+    "quantity": "4",
+    "notes": "Con tuercas y arandelas"
+   },
+   {
+    "name": "Tuercas embutidas M8",
+    "quantity": "4",
+    "notes": "Para empotrar en la madera"
+   },
+   {
+    "name": "Lija grano 120",
+    "quantity": "1 pliego",
+    "notes": "Para alisar las superficies"
+   }
+  ],
+  "steps": [
+   {
+    "tip": "Pide en la ferretería que te las corten a medida.",
+    "title": "Cortar las tablas",
+    "instruction": "Corta dos tablas iguales de 30×20 cm. Asegúrate de que sean lo más planas posible.",
+    "order": 1
+   },
+   {
+    "tip": "Lija siempre en la dirección de la veta de la madera.",
+    "title": "Lijar superficies",
+    "instruction": "Lija todas las superficies y bordes de ambas tablas hasta que estén suaves al tacto.",
+    "order": 2
+   },
+   {
+    "tip": "Usa una escuadra para asegurar la precisión.",
+    "title": "Marcar agujeros",
+    "instruction": "Marca 4 puntos a 3 cm de cada esquina en ambas tablas. Los puntos deben coincidir exactamente.",
+    "order": 3
+   },
+   {
+    "tip": "Coloca una tabla de sacrificio debajo para evitar astillado.",
+    "title": "Perforar",
+    "instruction": "Perfora los 4 agujeros en ambas tablas con broca de 8mm.",
+    "order": 4
+   },
+   {
+    "tip": "Aplica una gota de pegamento para fijarlas mejor.",
+    "title": "Instalar tuercas",
+    "instruction": "Empotra las tuercas M8 en la tabla inferior con un martillo suave.",
+    "order": 5
+   },
+   {
+    "tip": "Aprieta de forma uniforme en X para distribuir la presión.",
+    "title": "Ensamblar",
+    "instruction": "Pasa los tornillos de mariposa por la tabla superior y enrósca en las tuercas de la inferior.",
+    "order": 6
+   }
+  ],
+  "common_errors": [
+   {
+    "error": "Las tablas no quedan paralelas y la prensa no aprieta de forma uniforme",
+    "solution": "Verifica que los 4 agujeros estén perfectamente alineados en ambas tablas. Usa una plantilla de cartón para marcar los dos tableros a la vez."
+   },
+   {
+    "error": "Las tuercas embutidas giran y no aprietan",
+    "solution": "Aplica pegamento epoxi alrededor de la tuerca antes de embutirla. Espera 24 horas antes de usar la prensa."
+   },
+   {
+    "error": "La madera marca los libros al prensar",
+    "solution": "Forra las caras internas con fieltro grueso o cartón gris. Coloca siempre papel de cocina entre el libro y la prensa."
+   },
+   {
+    "error": "Los tornillos de mariposa son difíciles de apretar",
+    "solution": "Asegúrate de usar tornillos M8 con alas largas. Si hay mucha resistencia, aplica una gota de aceite en la rosca."
+   }
+  ],
+  "tips": "Puedes forrar las superficies internas con fieltro para proteger tus libros. Aplica cera o barniz a la madera para mayor durabilidad."
+ }
+]
