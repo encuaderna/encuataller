@@ -13,7 +13,7 @@
 
 Haz clic en el siguiente enlace y empieza directamente en el navegador, sin instalar nada:
 
-**Abrir app:** https://bind-build-lab.base44.app
+**Abrir app:** https://encuaderna.github.io/encuataller/
 
 ## Para quien es
 
@@ -22,4 +22,8 @@ Para cualquier persona que quiera aprender encuadernacion artesanal construyendo
 ---
 
 *Creada con entusiasmo por [Artesana Dominguera](https://github.com/encuaderna)*
-*Ver todas las apps: https://encuaderna.github.io/encuaderna-apps/*
+*Ver todas las apps: https://encuaderna.github.io/*
+
+## Datos y funcionamiento
+
+No usa servidor ni cuentas. Las 25 guias estan en `src/data/guias.json`. Las preferencias quedan solo en el navegador.

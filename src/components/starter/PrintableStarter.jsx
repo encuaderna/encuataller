@@ -79,7 +79,7 @@ function PrintContent() {
       {/* Header */}
       <div className="text-center mb-6 pb-4 border-b-2 border-gray-800">
         <h1 className="text-xl font-bold text-gray-900 mb-1">EncuaTaller — Kit mínimo para empezar</h1>
-        <p className="text-xs text-gray-500">encuataller.base44.app · Imprimible para principiantes</p>
+        <p className="text-xs text-gray-500">encuaderna.github.io/encuataller · Imprimible para principiantes</p>
       </div>
 
       {/* Intro */}
@@ -136,7 +136,7 @@ function PrintContent() {
 
       {/* Footer */}
       <div className="mt-6 pt-3 border-t border-gray-200 text-center">
-        <p className="text-xs text-gray-400">encuataller.base44.app — Guías gratuitas para encuadernación artesanal</p>
+        <p className="text-xs text-gray-400">encuaderna.github.io/encuataller — Guías gratuitas para encuadernación artesanal</p>
       </div>
     </div>
   );

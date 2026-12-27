@@ -15,7 +15,7 @@ export default function AppLayout() {
         <div className="flex flex-wrap justify-center gap-3">
           <span className="text-xs text-muted-foreground/60 self-center">Más apps:</span>
           <a
-            href="https://bind-calm-create.base44.app"
+            href="https://encuaderna.github.io/encuaderna/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-xs px-3 py-1.5 rounded-full border border-border hover:border-primary/40 hover:text-primary transition-colors"
@@ -23,15 +23,15 @@ export default function AppLayout() {
             Encuaderna
           </a>
           <a
-            href="https://print-masked-flow-pro.base44.app"
+            href="https://encuaderna.github.io/imposimple/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-xs px-3 py-1.5 rounded-full border border-border hover:border-primary/40 hover:text-primary transition-colors"
           >
-            ImposSimple
+            ImpoSimple
           </a>
           <a
-            href="https://bind-craft-calm.base44.app"
+            href="https://encuaderna.github.io/taller-apps/encuadernacion/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-xs px-3 py-1.5 rounded-full border border-border hover:border-primary/40 hover:text-primary transition-colors"
@@ -39,12 +39,12 @@ export default function AppLayout() {
             Encuadernación Artesanal
           </a>
           <a
-            href="https://box-craft-logic.base44.app"
+            href="https://encuaderna.github.io/taller-apps/cajalibro/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-xs px-3 py-1.5 rounded-full border border-border hover:border-primary/40 hover:text-primary transition-colors"
           >
-            Caja libro Facil
+            CajaLibro Fácil
           </a>
         </div>
       </footer>

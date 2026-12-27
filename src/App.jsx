@@ -2,9 +2,8 @@ import { Toaster } from "@/components/ui/toaster"
 import { ThemeProvider } from "next-themes"
 import { QueryClientProvider } from '@tanstack/react-query'
 import { queryClientInstance } from '@/lib/query-client'
-import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
+import { HashRouter as Router, Route, Routes } from 'react-router-dom';
 import PageNotFound from './lib/PageNotFound';
-import { AuthProvider } from '@/lib/AuthContext';
 import ScrollToTop from './components/ScrollToTop';
 import AppLayout from './components/layout/AppLayout';
 import Home from './pages/Home';
@@ -13,7 +12,7 @@ import ToolDetail from './pages/ToolDetail';
 import About from './pages/About';
 import Starter from './pages/Starter';
 
-const AuthenticatedApp = () => {
+const Rutas = () => {
   return (
     <Routes>
       <Route element={<AppLayout />}>
@@ -33,15 +32,13 @@ function App() {
 
   return (
     <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
-    <AuthProvider>
       <QueryClientProvider client={queryClientInstance}>
         <Router>
           <ScrollToTop />
-          <AuthenticatedApp />
+          <Rutas />
         </Router>
         <Toaster />
       </QueryClientProvider>
-    </AuthProvider>
     </ThemeProvider>
   )
 }

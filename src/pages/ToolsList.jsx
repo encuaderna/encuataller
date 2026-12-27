@@ -1,6 +1,5 @@
 import React, { useState } from "react";
-import { base44 } from "@/api/base44Client";
-import { useQuery } from "@tanstack/react-query";
+import { listarGuias } from "@/data/guias";
 import { Skeleton } from "@/components/ui/skeleton";
 import ToolCard from "@/components/tools/ToolCard";
 import ToolListRow from "@/components/tools/ToolListRow";
@@ -20,10 +19,8 @@ export default function ToolsList() {
     setViewMode(mode);
   };
 
-  const { data: tools = [], isLoading } = useQuery({
-    queryKey: ["tools"],
-    queryFn: () => base44.entities.Tool.list(),
-  });
+  const tools = listarGuias();
+  const isLoading = false;
 
   const filtered = tools
     .filter((t) => category === "all" || t.category === category)

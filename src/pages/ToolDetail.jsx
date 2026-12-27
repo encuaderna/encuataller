@@ -1,7 +1,6 @@
 import React from "react";
-import { useQuery } from "@tanstack/react-query";
-import { base44 } from "@/api/base44Client";
-import { Link } from "react-router-dom";
+import { buscarGuia } from "@/data/guias";
+import { Link, useParams } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { ArrowLeft, Clock, DollarSign, Lightbulb } from "lucide-react";
 import { Skeleton } from "@/components/ui/skeleton";
@@ -14,14 +13,12 @@ import CurrencySelector from "@/components/tools/CurrencySelector";
 import { useCurrency, convertCost } from "@/hooks/useCurrency";
 
 export default function ToolDetail() {
-  const toolId = window.location.pathname.split("/").pop();
+  const { id: toolId } = useParams();
 
   const { currency } = useCurrency();
 
-  const { data: tool, isLoading } = useQuery({
-    queryKey: ["tool", toolId],
-    queryFn: () => base44.entities.Tool.get(toolId),
-  });
+  const tool = buscarGuia(toolId);
+  const isLoading = false;
 
   if (isLoading) {
     return (
