@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useSyncExternalStore } from "react";
 
 // Approximate exchange rates relative to USD (updated manually)
 const RATES = {
@@ -43,15 +43,18 @@ export function convertCost(rangeStr, targetCurrency) {
   return `${symbol}${converted.join(" – ")}`;
 }
 
+// Una sola moneda para toda la app: al cambiarla, todos los costos se actualizan de inmediato.
+let actual = "USD";
+try { actual = localStorage.getItem("preferred_currency") || "USD"; } catch { /* sin almacenamiento */ }
+const oyentes = new Set();
+const suscribir = (f) => { oyentes.add(f); return () => oyentes.delete(f); };
+const setCurrency = (code) => {
+  actual = code;
+  try { localStorage.setItem("preferred_currency", code); } catch { /* vale solo para esta visita */ }
+  oyentes.forEach((f) => f());
+};
+
 export function useCurrency() {
-  const [currency, setCurrencyState] = useState(() => {
-    return localStorage.getItem("preferred_currency") || "USD";
-  });
-
-  const setCurrency = (code) => {
-    localStorage.setItem("preferred_currency", code);
-    setCurrencyState(code);
-  };
-
+  const currency = useSyncExternalStore(suscribir, () => actual);
   return { currency, setCurrency };
 }

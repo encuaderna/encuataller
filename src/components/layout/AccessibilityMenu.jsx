@@ -9,6 +9,7 @@ const defaults = {
   lineHeight: false, // espaciado ampliado
   reduceMotion: false,
   highContrast: false,
+  dyslexicFont: false,
 };
 
 export default function AccessibilityMenu() {
@@ -30,6 +31,7 @@ export default function AccessibilityMenu() {
     root.classList.toggle("leading-loose", settings.lineHeight);
     root.classList.toggle("motion-reduce", settings.reduceMotion);
     root.classList.toggle("high-contrast", settings.highContrast);
+    root.classList.toggle("fuente-dislexia", settings.dyslexicFont);
     localStorage.setItem(STORAGE_KEY, JSON.stringify(settings));
   }, [settings]);
 
@@ -54,7 +56,7 @@ export default function AccessibilityMenu() {
         aria-label="Opciones de accesibilidad"
         aria-expanded={open}
         aria-haspopup="dialog"
-        className="rounded-lg w-9 h-9"
+        className="rounded-lg w-11 h-11"
       >
         <Accessibility className="w-4 h-4" aria-hidden="true" />
       </Button>
@@ -105,6 +107,14 @@ export default function AccessibilityMenu() {
               ))}
             </div>
           </div>
+
+          <ToggleRow
+            icon={Type}
+            label="Letra para dislexia"
+            description="Usa OpenDyslexic"
+            checked={settings.dyslexicFont}
+            onChange={(v) => set("dyslexicFont", v)}
+          />
 
           {/* Line height */}
           <ToggleRow

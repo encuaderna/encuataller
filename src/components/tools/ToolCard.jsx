@@ -15,7 +15,6 @@ export default function ToolCard({ tool }) {
     <Link
       to={`/tools/${tool.id}`}
       className="block group focus-visible:outline-none"
-      aria-label={`Ver instrucciones para: ${tool.name}`}
     >
       <Card className="h-full transition-all duration-200 hover:shadow-md hover:border-primary/30 group-focus-visible:ring-2 group-focus-visible:ring-ring group-focus-visible:ring-offset-2">
         <CardContent className="p-5">
@@ -25,9 +24,9 @@ export default function ToolCard({ tool }) {
                 <CategoryIcon category={tool.category} />
               </div>
               <div>
-                <h3 className="font-semibold text-foreground leading-tight">
+                <h2 className="font-semibold text-foreground leading-tight">
                   {tool.name}
-                </h3>
+                </h2>
                 <p className="text-xs text-muted-foreground mt-0.5">{categoryLabel}</p>
               </div>
             </div>
@@ -41,13 +40,13 @@ export default function ToolCard({ tool }) {
           <div className="flex items-center gap-4 flex-wrap">
             <DifficultyBadge difficulty={tool.difficulty} />
             {convertedCost && (
-              <span className="flex items-center gap-1 text-xs text-muted-foreground" aria-label={`Coste estimado: ${convertedCost}`}>
+              <span className="flex items-center gap-1 text-xs text-muted-foreground">
                 <DollarSign className="w-3.5 h-3.5" aria-hidden="true" />
                 {convertedCost}
               </span>
             )}
             {tool.build_time && (
-              <span className="flex items-center gap-1 text-xs text-muted-foreground" aria-label={`Tiempo de construcción: ${tool.build_time}`}>
+              <span className="flex items-center gap-1 text-xs text-muted-foreground">
                 <Clock className="w-3.5 h-3.5" aria-hidden="true" />
                 {tool.build_time}
               </span>

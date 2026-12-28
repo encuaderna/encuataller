@@ -163,13 +163,12 @@ export default function Starter() {
       </div>
 
       {/* Checklist */}
-      <div className="space-y-3" role="list" aria-label="Lista de herramientas mínimas">
+      <div className="space-y-3" role="group" aria-label="Lista de herramientas mínimas">
         {STARTER_KIT.map((item) => {
           const done = checked.has(item.id);
           return (
             <button
               key={item.id}
-              role="listitem"
               onClick={() => toggle(item.id)}
               className={`w-full text-left p-4 rounded-xl border transition-all duration-200 ${
                 done

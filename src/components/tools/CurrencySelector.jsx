@@ -23,6 +23,7 @@ export default function CurrencySelector() {
   const { currency, setCurrency } = useCurrency();
 
   return (
+    <div>
     <div className="flex items-center gap-2">
       <label htmlFor="currency-select" className="text-xs text-muted-foreground whitespace-nowrap">
         Moneda:
@@ -31,13 +32,15 @@ export default function CurrencySelector() {
         id="currency-select"
         value={currency}
         onChange={(e) => setCurrency(e.target.value)}
-        className="text-xs rounded-md border border-border bg-background text-foreground px-2 py-1 focus:outline-none focus:ring-2 focus:ring-ring"
+        className="text-xs rounded-md border border-border bg-background text-foreground px-2 min-h-[44px] focus:outline-none focus:ring-2 focus:ring-ring"
         aria-label="Seleccionar moneda"
       >
         {CURRENCIES.map((c) => (
           <option key={c.code} value={c.code}>{c.label}</option>
         ))}
       </select>
+    </div>
+    {currency !== "USD" && <p className="text-xs text-muted-foreground mt-1">Conversión aproximada, con tasas fijas de referencia.</p>}
     </div>
   );
 }

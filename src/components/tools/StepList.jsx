@@ -62,7 +62,7 @@ export default function StepList({ steps }) {
                     ? "border-primary/40 bg-accent"
                     : "border-border bg-card hover:border-primary/20"
                 }`}
-                aria-label={`Paso ${step.order}: ${step.title}. ${isComplete ? "Completado" : "Sin completar"}. Pulsa para cambiar.`}
+                aria-pressed={isComplete}
               >
                 <div className="flex items-start gap-3">
                   {/* Step number / check */}

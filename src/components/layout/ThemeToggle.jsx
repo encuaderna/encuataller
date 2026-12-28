@@ -14,7 +14,7 @@ export default function ThemeToggle() {
       size="icon"
       onClick={() => setTheme(isDark ? "light" : "dark")}
       aria-label={isDark ? "Cambiar a modo claro" : "Cambiar a modo oscuro"}
-      className="rounded-lg w-9 h-9"
+      className="rounded-lg w-11 h-11"
     >
       {isDark ? (
         <Sun className="w-4 h-4" aria-hidden="true" />
